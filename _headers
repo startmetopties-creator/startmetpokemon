@@ -25,3 +25,7 @@
 
 /downloads/*
   Cache-Control: public, max-age=604800
+
+# Afvinklijsten zijn de beloning voor aanmelden: de setpagina met het aanmeldblok moet ranken, niet de PDF.
+/downloads/setlijsten/*
+  X-Robots-Tag: noindex
