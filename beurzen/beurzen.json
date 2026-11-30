@@ -11,7 +11,7 @@
     "gecontroleerd": "Datum waarop jij deze regel voor het laatst hebt nagelopen. Staat zichtbaar op de kaart, dat is precies wat de concurrentie niet doet.",
     "land": "Alleen invullen voor een beurs buiten Nederland, als landcode (BE). Provincie wordt dan 'Belgie' voor het filter."
   },
-  "laatst_bijgewerkt": "2026-11-23",
+  "laatst_bijgewerkt": "2026-11-30",
   "vindplaatsen": [
     {
       "naam": "Collectors Garden",
@@ -2177,7 +2177,7 @@
       "plaats": "Vijfhuizen",
       "provincie": "Noord-Holland",
       "locatie": "Expo Greater Amsterdam",
-      "adres": null,
+      "adres": "Stelling 1, 2141 SB Vijfhuizen",
       "datums": [
         {
           "start": "2026-12-12"
@@ -2186,19 +2186,23 @@
       "reeks": null,
       "tijden": {
         "open": "11:00",
-        "sluit": null,
+        "sluit": "16:30",
         "early": "10:00"
       },
-      "entree": null,
+      "entree": {
+        "normaal": "12,50",
+        "early": "17,00",
+        "kind": "kinderen 5 t/m 12 jaar 9,00 euro, prijzen inclusief 1 euro servicekosten"
+      },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
+      "tickets": "https://shop.weeztix.com/92a910f0-d07f-4cbf-bb02-91aaa0ba6edd",
       "site": null,
       "bron": "https://www.pokeradar.nl/evenement/pocketflex-expo-greater-amsterdam-12-december-2026",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "gecontroleerd": "2026-11-30",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Expo Greater Amsterdam, Vijfhuizen."
+      "omschrijving": "Pocketflex XXL, voor het eerst in Expo Greater Amsterdam in Vijfhuizen. Grote TCG-beurs met volgens de organisator rond de 200 tafels."
     },
     {
       "id": "pokedorkz-x-blast-galaxy-amsterdam",
@@ -2207,28 +2211,36 @@
       "plaats": "Amsterdam",
       "provincie": "Noord-Holland",
       "locatie": "Blast Galaxy",
-      "adres": null,
+      "adres": "Magneetstraat 5, 1014 CC Amsterdam",
       "datums": [
         {
           "start": "2026-12-13"
+        },
+        {
+          "start": "2027-01-09",
+          "eind": "2027-01-10"
         }
       ],
       "reeks": null,
       "tijden": {
         "open": "10:00",
-        "sluit": null,
+        "sluit": "17:00",
         "early": null
       },
-      "entree": null,
+      "entree": {
+        "normaal": "7,50",
+        "early": null,
+        "kind": "kinderen t/m 11 jaar 5,00 euro, volgens de agenda van Pokeradar"
+      },
       "standhouders": null,
       "graded": null,
       "tickets": null,
       "site": null,
       "bron": "https://www.pokeradar.nl/evenement/pokedorkz-x-blast-galaxy-amsterdam-13-december-2026",
-      "gecontroleerd": "2026-11-13",
+      "gecontroleerd": "2026-11-30",
       "status": "onder voorbehoud",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Blast Galaxy, Amsterdam."
+      "omschrijving": "Kleine verzamelbeurs in de retro-arcade Blast Galaxy in Amsterdam, met Pokemon, sealed en andere TCG's. In januari een tweedaagse editie."
     },
     {
       "id": "tcg-master-expo-classic-christmas-countdown-eemnes",
