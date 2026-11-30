@@ -1,42 +1,42 @@
 {
-  "opmerking": "Maandelijks bijwerken tijdens de marktupdate-sessie. Prijzen alleen uit geverifieerde bron (prijzen van Mick, screenshot of live productpagina). 'verandering' is het verschil t.o.v. de vorige peiling als string (bijv. '+6%' of '-3%'), of null bij een eerste peiling. Peiling 31 oktober 2026: alle zeven prijzen aangeleverd door Mick op 31 oktober, verandering berekend t.o.v. de peiling van 3 oktober 2026. update_url wijst naar de marktupdate van oktober 2026.",
-  "peildatum": "31 oktober 2026",
-  "update_url": "/nieuws/marktupdate-oktober-2026",
+  "opmerking": "Maandelijks bijwerken tijdens de marktupdate-sessie. Prijzen alleen uit geverifieerde bron (prijzen van Mick, screenshot of live productpagina). 'verandering' is het verschil t.o.v. de vorige peiling als string (bijv. '+6%' of '-3%'), of null bij een eerste peiling. Peiling 30 november 2026: alle zeven prijzen aangeleverd door Mick op 30 november, verandering berekend t.o.v. de peiling van 31 oktober 2026. update_url wijst naar de marktupdate van november 2026.",
+  "peildatum": "30 november 2026",
+  "update_url": "/nieuws/marktupdate-november-2026",
   "items": [
     {
       "naam": "Charizard EX 199",
-      "prijs": "€390",
-      "verandering": "+11%"
-    },
-    {
-      "naam": "Pikachu with Grey Felt Hat",
-      "prijs": "€620",
+      "prijs": "€370",
       "verandering": "-5%"
     },
     {
+      "naam": "Pikachu with Grey Felt Hat",
+      "prijs": "€600",
+      "verandering": "-3%"
+    },
+    {
       "naam": "Lugia V (Silver Tempest)",
-      "prijs": "€440",
-      "verandering": "-2%"
+      "prijs": "€420",
+      "verandering": "-5%"
     },
     {
       "naam": "Moonbreon PSA 10",
-      "prijs": "€3.799",
-      "verandering": "+6%"
+      "prijs": "€3.750",
+      "verandering": "-1%"
     },
     {
       "naam": "151 ETB",
-      "prijs": "€440",
-      "verandering": "-12%"
+      "prijs": "€480",
+      "verandering": "+9%"
     },
     {
       "naam": "Prismatic Evolutions ETB",
-      "prijs": "€144",
-      "verandering": "-4%"
+      "prijs": "€150",
+      "verandering": "+4%"
     },
     {
       "naam": "Prismatic Evolutions Booster Bundle",
-      "prijs": "€78",
-      "verandering": "-13%"
+      "prijs": "€85",
+      "verandering": "+9%"
     }
   ]
 }
