@@ -1,25 +1,25 @@
-/* Black Friday 2026: MintArca-campagne op Start Met Pokémon.
- * Loopt t/m maandag 30 november 23:59 (code SLAB20, 20%, alleen voor deze site).
+/* Cyber Week 2026 (eerst Black Friday): MintArca-campagne op Start Met Pokémon.
+ * Loopt t/m zondag 6 december 23:59 (code SLAB20, 20%, alleen voor deze site). Black Friday liep 24-30 nov.
  * nav.js laadt dit script in plaats van promo.js zolang de campagne loopt; daarna
  * valt alles vanzelf terug op de gewone pop-up. Niets in de HTML-pagina's aangepast.
  *
  * Drie onderdelen:
  *  1. Pop-up: na 6 seconden of 25% scrollen. Desktop een kaart in het midden,
  *     mobiel een kaart onderaan (geen schermvullende pop-up, Google straft dat af).
- *  2. Lopende Black Friday-balk onderaan het scherm (zoals Hears), met aftelling.
+ *  2. Lopende Cyber Week-balk onderaan het scherm (zoals Hears), met aftelling.
  *     Klik opent de pop-up. Foto's in pop-up en blok wisselen automatisch.
- *  3. Het MintArca-blok in de gidsen krijgt de Black Friday-prijzen en de code.
- * Meten: GA4 mintarca_click (plek blok/popup, inhoud=blackfriday) en
+ *  3. Het MintArca-blok in de gidsen krijgt de actieprijzen en de code.
+ * Meten: GA4 mintarca_click (plek blok/popup, inhoud=blackfriday t/m 30 nov, daarna cyberweek) en
  * het gebruik van SLAB20 in Shopify.
  */
 (function () {
-  var END = Date.parse('2026-11-30T23:59:59+01:00');
+  var END = Date.parse('2026-12-06T23:59:59+01:00');
   if (!(Date.now() < END)) return;
 
   var CODE = 'SLAB20';
   var PCT = 20;
-  var KEY = 'smp_bf26_until';
-  var KEY_PILL = 'smp_bf26_pill_off';
+  var KEY = 'smp_cw26_until';
+  var KEY_PILL = 'smp_cw26_pill_off';
   var SKIP = /^\/(disclaimer|privacyverklaring|contact|bedankt|bedankt-nieuwsbrief|404|hoe-wij-werken)(\.html)?$/;
   var PAGE = (location.pathname.replace(/\.html$/, '').replace(/^\/|\/$/g, '') || 'home').replace(/\//g, '-');
 
@@ -28,7 +28,7 @@
   var P = [['1 Guard', 7.95], ['5-pack', 29.95], ['10-pack', 55]];
 
   function link(medium) {
-    var u = 'utm_source=startmetpokemon&utm_medium=' + medium + '&utm_campaign=' + encodeURIComponent(PAGE) + '&utm_content=blackfriday';
+    var u = 'utm_source=startmetpokemon&utm_medium=' + medium + '&utm_campaign=' + encodeURIComponent(PAGE) + '&utm_content=cyberweek';
     return 'https://mintarca.com/discount/' + CODE + '?redirect=' + encodeURIComponent('/nl/products/guard?' + u) + '&' + u;
   }
 
@@ -112,7 +112,7 @@
       '#smp-bf-pill .bf-left{color:#5d6063;font-variant-numeric:tabular-nums}',
       '#smp-bf-pill .bf-px{background:#dcdcd8;border:0;color:#333;width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:16px;line-height:1}',
       '@media (max-width:640px){#smp-bf-pill{left:50%;bottom:12px;transform:translate(-50%,12px);white-space:nowrap;font-size:.8rem}#smp-bf-pill.is-on{transform:translate(-50%,0)}}',
-      /* lopende Black Friday-balk onderaan (zoals Hears) */
+      /* lopende actiebalk onderaan (zoals Hears) */
       '#smp-bf-tick{position:fixed;left:0;right:0;bottom:0;z-index:8900;height:46px;background:#f2f3f2;color:#0c0c0d;display:flex;align-items:center;overflow:hidden;font:700 .82rem ' + SANS + ';letter-spacing:.14em;text-transform:uppercase;cursor:pointer;box-shadow:0 -6px 24px rgba(0,0,0,.45);border-top:1px solid #d8d8d4;transform:translateY(100%);transition:transform .35s ease}',
       '#smp-bf-tick.is-on{transform:none}',
       '#smp-bf-tick .tk-track{display:flex;white-space:nowrap;animation:smpTick 38s linear infinite;will-change:transform}',
@@ -217,16 +217,16 @@
     if (mobile) el.className = 'is-mob';
     el.setAttribute('role', 'dialog');
     el.setAttribute('aria-modal', mobile ? 'false' : 'true');
-    el.setAttribute('aria-label', 'Black Friday-aanbieding van de makers van deze site');
+    el.setAttribute('aria-label', 'Cyber Week-aanbieding van de makers van deze site');
     el.innerHTML =
       '<div class="bf-card">' +
         '<button type="button" class="bf-x" aria-label="Sluiten">&times;</button>' +
-        '<div class="bf-img" role="img" aria-label="PSA-slabs in Guard-hoezen in verschillende kleuren"><span class="bf-tag"><img src="/assets/ma-wordmark-white.svg" alt="MintArca"><i></i>Black Friday</span></div>' +
+        '<div class="bf-img" role="img" aria-label="PSA-slabs in Guard-hoezen in verschillende kleuren"><span class="bf-tag"><img src="/assets/ma-wordmark-white.svg" alt="MintArca"><i></i>Cyber Week</span></div>' +
         '<div class="bf-body">' +
           (mobile ? '<img class="bf-wm" src="/assets/ma-wordmark-white.svg" alt="MintArca">' : '') +
-          '<p class="bf-label">Black Friday &middot; ' + (mobile ? 'van de makers' : 'van de makers van deze site') + '</p>' +
+          '<p class="bf-label">Cyber Week &middot; ' + (mobile ? 'van de makers' : 'van de makers van deze site') + '</p>' +
           '<p class="bf-h">20% op <em>alle</em> Guards</p>' +
-          '<p class="bf-t">' + (mobile ? 'Code alleen voor lezers van deze site. T/m maandag 30 november.' : 'Een code alleen voor lezers van Start Met Pok&eacute;mon. De TPU-hoes voor je PSA-slab, in 11 kleuren. Geldig tot en met maandag 30 november.') + '</p>' +
+          '<p class="bf-t">' + (mobile ? 'Code alleen voor lezers van deze site. T/m zondag 6 december.' : 'Een code alleen voor lezers van Start Met Pok&eacute;mon. De TPU-hoes voor je PSA-slab, in 11 kleuren. Geldig tot en met zondag 6 december.') + '</p>' +
           '<div class="bf-cd" aria-label="Tijd tot het einde van de actie">' + cdHtml() + '</div>' +
           '<ul class="bf-pr">' + prices() + '</ul>' +
           '<div class="bf-code"><span>Code&nbsp; <b>' + CODE + '</b></span><button type="button" class="bf-copy">Kopieer</button></div>' +
@@ -280,7 +280,7 @@
 
   function tickItems() {
     var one =
-      '<span class="tk-item"><span class="tk-red">Black Friday</span><span class="tk-sep">|</span><span class="tk-dot"></span>Nu live</span>' +
+      '<span class="tk-item"><span class="tk-red">Cyber Week</span><span class="tk-sep">|</span><span class="tk-dot"></span>Nu live</span>' +
       '<span class="tk-item"><img class="tk-wm" src="/assets/ma-wordmark-white.svg" alt=""></span>' +
       '<span class="tk-item">20% op alle Guards</span><span class="tk-sep">&middot;</span>' +
       '<span class="tk-item">Code <span class="tk-code">' + CODE + '</span></span><span class="tk-sep">&middot;</span>' +
@@ -299,7 +299,7 @@
       bar.id = 'smp-bf-tick';
       bar.setAttribute('role', 'button');
       bar.setAttribute('tabindex', '0');
-      bar.setAttribute('aria-label', 'Black Friday: 20% korting op alle Guards met code ' + CODE + '. Bekijk de aanbieding.');
+      bar.setAttribute('aria-label', 'Cyber Week: 20% korting op alle Guards met code ' + CODE + '. Bekijk de aanbieding.');
       bar.innerHTML = '<div class="tk-track">' + tickItems() + '</div><button type="button" class="tk-x" aria-label="Balk verbergen">&times;</button>';
       bar.addEventListener('click', function (e) {
         if (e.target.closest('.tk-x')) { set(KEY_PILL, Date.now() + 864e5); hideTick(true); return; }
@@ -342,7 +342,7 @@
       var label = body.querySelector('.maker-label');
       var rib = document.createElement('p');
       rib.className = 'bf-ribbon';
-      rib.innerHTML = 'Black Friday <i>-20%</i><span class="bf-rl">' + shortLeft() + '</span>';
+      rib.innerHTML = 'Cyber Week <i>-20%</i><span class="bf-rl">' + shortLeft() + '</span>';
       if (label) label.parentNode.insertBefore(rib, label.nextSibling); else body.insertBefore(rib, body.firstChild);
       var pr = body.querySelector('.maker-price');
       if (pr) {

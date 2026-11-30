@@ -67,11 +67,11 @@
     });
   }
 
-  // Black Friday 2026 (t/m 30 nov 23:59): bf.js in plaats van de gewone pop-up. Daarna vanzelf terug.
+  // Black Friday + Cyber Week 2026 (t/m 6 dec 23:59): bf.js in plaats van de gewone pop-up. Daarna vanzelf terug.
   function loadPromo() {
-    var bf = Date.now() < Date.parse('2026-11-30T23:59:59+01:00');
+    var bf = Date.now() < Date.parse('2026-12-06T23:59:59+01:00');
     var s = document.createElement('script');
-    s.src = bf ? '/assets/bf.js?v=20261124f' : '/assets/promo.js?v=20261108c';
+    s.src = bf ? '/assets/bf.js?v=20261130cw' : '/assets/promo.js?v=20261108c';
     s.defer = true;
     document.body.appendChild(s);
   }
