@@ -77,7 +77,7 @@
           '<p class="pr-label">Van de makers van deze site</p>' +
           '<p class="pr-h">10% korting op je eerste Guards</p>' +
           '<p class="pr-t">' + (mobile ? 'TPU-hoes voor je PSA-slab, vanaf &euro;7,95.' : 'Een flexibele TPU-hoes voor je PSA-slab. Beschermt tegen stoten en krassen, de voorkant blijft open.') + '</p>' +
-          '<ul><li>Vanaf &euro;7,95, 5 voor &euro;29,95</li><li>Verzonden vanuit Utrecht, binnen 1 tot 2 werkdagen</li><li>Gratis verzending vanaf &euro;60</li></ul>' +
+          '<ul><li>Vanaf &euro;7,95, 5 voor &euro;29,95</li><li>Verzonden vanuit Utrecht, binnen 1 tot 2 werkdagen</li><li>Gratis verzending in Nederland vanaf &euro;25</li></ul>' +
           '<div class="pr-sw" aria-label="11 kleuren">' + SW + '</div>' +
           '<div class="pr-code"><span>Jouw code</span><b>WELCOME10</b></div>' +
           '<a class="pr-btn" href="' + URL + '" target="_blank" rel="sponsored noopener">Claim 10% korting</a>' +

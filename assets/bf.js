@@ -231,7 +231,7 @@
           '<ul class="bf-pr">' + prices() + '</ul>' +
           '<div class="bf-code"><span>Code&nbsp; <b>' + CODE + '</b></span><button type="button" class="bf-copy">Kopieer</button></div>' +
           '<a class="bf-btn" href="' + link('popup') + '" target="_blank" rel="sponsored noopener">Shop met 20% korting</a>' +
-          '<p class="bf-small">De code staat er bij het afrekenen al op. Gratis verzending vanaf &euro;60.</p>' +
+          '<p class="bf-small">De code staat er bij het afrekenen al op. Gratis verzending in Nederland vanaf &euro;25.</p>' +
           '<button type="button" class="bf-no">Nee, bedankt</button>' +
         '</div>' +
       '</div>';

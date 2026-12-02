@@ -71,7 +71,7 @@
   function loadPromo() {
     var bf = Date.now() < Date.parse('2026-12-06T23:59:59+01:00');
     var s = document.createElement('script');
-    s.src = bf ? '/assets/bf.js?v=20261130cw' : '/assets/promo.js?v=20261108c';
+    s.src = bf ? '/assets/bf.js?v=20261202ship' : '/assets/promo.js?v=20261202ship';
     s.defer = true;
     document.body.appendChild(s);
   }
