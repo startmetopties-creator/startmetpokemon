@@ -34,3 +34,6 @@ node_modules/
 # Worker-code en databaseschema, horen niet als bestand op de site
 worker/
 migrations/
+
+# Werkmap met previews en tussenproducten van Claude, hoort niet op de site
+Claude outputs/
