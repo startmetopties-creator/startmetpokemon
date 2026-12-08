@@ -256,6 +256,8 @@
     .tool-result { padding: 30px 32px; background: var(--surface); }
     .result-verdict { font-family: var(--serif); font-size: 1.55rem; line-height: 1.3; letter-spacing: -0.01em; margin-bottom: 6px; }
     .result-verdict.positive { color: var(--accent); }
+    .result-next { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--hairline); font-size: .9rem; line-height: 1.6; color: var(--text-soft); }
+    .result-next a { color: var(--accent); }
     .result-sub { color: var(--text-muted); font-size: .92rem; margin-bottom: 24px; }
 
     .gauge { margin-bottom: 26px; }
@@ -605,6 +607,8 @@
 
         <div class="result-flags" id="resultFlags"></div>
 
+        <p class="result-next" id="resultNext" style="display:none">Gaat hij naar PSA? Bescherm de slab als hij terugkomt, met een <a href="https://mintarca.com/nl/products/guard?utm_source=startmetpokemon&amp;utm_medium=gids&amp;utm_campaign=grading-rekenhulp&amp;utm_content=na-uitkomst" target="_blank" rel="sponsored noopener">Guard van de makers van deze site</a>. Wat je verder doet tot de slab binnen is: <a href="/grading/goede-kaart-getrokken">een goede kaart getrokken, dit doe je nu</a>.</p>
+
         <button type="button" class="copy-btn" id="copyBtn" style="display:none">Kopieer deze rekensom</button>
       </div>
 
@@ -896,7 +900,7 @@
       });
 
       function hideResult() {
-        ['gauge', 'probBars', 'resultStats', 'sensBox', 'scenarioTable', 'routeTable', 'copyBtn'].forEach(function(id) {
+        ['gauge', 'probBars', 'resultStats', 'sensBox', 'scenarioTable', 'routeTable', 'copyBtn', 'resultNext'].forEach(function(id) {
           byId(id).style.display = 'none';
         });
         byId('resultFlags').innerHTML = '';
@@ -995,6 +999,7 @@
 
         // Oordeel (educatief, geen advies)
         verdict.className = 'result-verdict ' + (delta > 0 ? 'positive' : 'negative');
+        byId('resultNext').style.display = delta > 0 ? 'block' : 'none';
         if (delta > 0.2 * (raw + cost)) {
           verdict.textContent = 'De rekensom valt duidelijk positief uit';
           sub.textContent = 'De gewogen verwachting ligt ' + euro(delta) + ' boven je huidige waarde plus kosten. Kijk wel naar de spreiding in de tabel: het verschil zit vrijwel altijd in de 10.';
