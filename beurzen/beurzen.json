@@ -11,7 +11,7 @@
     "gecontroleerd": "Datum waarop jij deze regel voor het laatst hebt nagelopen. Staat zichtbaar op de kaart, dat is precies wat de concurrentie niet doet.",
     "land": "Alleen invullen voor een beurs buiten Nederland, als landcode (BE). Provincie wordt dan 'Belgie' voor het filter."
   },
-  "laatst_bijgewerkt": "2026-11-30",
+  "laatst_bijgewerkt": "2026-12-08",
   "vindplaatsen": [
     {
       "naam": "Collectors Garden",
@@ -1188,7 +1188,7 @@
     {
       "id": "dutchtcgevents-almelo",
       "naam": "DutchTCGevents XL",
-      "organisator": null,
+      "organisator": "DutchTCGEvents",
       "plaats": "Almelo",
       "provincie": "Overijssel",
       "locatie": "Topsporthal IISPA",
@@ -1215,22 +1215,22 @@
       "entree": {
         "normaal": null,
         "early": null,
-        "kind": "vanaf 7,50 euro volgens de agenda van Pokeradar"
+        "kind": null
       },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/dutchtcgevents-almelo-19-december-2026",
-      "gecontroleerd": "2026-10-30",
-      "status": "onder voorbehoud",
+      "tickets": "https://dutchtcgevents.nl/",
+      "site": "https://dutchtcgevents.nl/",
+      "bron": "https://dutchtcgevents.nl/",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Topsporthal IISPA, Almelo."
+      "omschrijving": "Grote TCG-beurs in Topsporthal IISPA in Almelo. VIP-bezoekers zijn er van 10:00 tot 11:00 als eerste in, daarna is de reguliere entree. Tickets koop je in de shop op de site van de organisator."
     },
     {
       "id": "groningen-card-expo",
-      "naam": "Groningen Card Expo",
-      "organisator": null,
+      "naam": "Groningen Card Expo (Christmas XXL)",
+      "organisator": "Heated Shop",
       "plaats": "Groningen",
       "provincie": "Groningen",
       "locatie": "De Loods",
@@ -1249,17 +1249,17 @@
       "entree": {
         "normaal": null,
         "early": null,
-        "kind": "vanaf 5,00 euro volgens de agenda van Pokeradar"
+        "kind": "kinderen tot 5 jaar gratis; early bird-, VIP-, regulier- en middagtickets in de shop van de organisator"
       },
       "standhouders": "ongeveer 100 tafels",
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/groningen-card-expo-groningen-20-december-2026",
-      "gecontroleerd": "2026-10-30",
-      "status": "onder voorbehoud",
+      "tickets": "https://heatedshop.nl/groningen-card-expo/",
+      "site": "https://heatedshop.nl/groningen-card-expo/",
+      "bron": "https://heatedshop.nl/groningen-card-expo/",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in De Loods, Groningen. Volgens de agenda van Pokeradar staan er ongeveer 100 tafels."
+      "omschrijving": "Kersteditie van de Groningen Card Expo in De Loods, met Pokemon, One Piece en andere TCG's. VIP vanaf 10:00, regulier van 11:00 tot 16:00."
     },
     {
       "id": "xclusive-collectors-rosmalen",
@@ -1644,7 +1644,7 @@
     {
       "id": "poyukecon-wateringen",
       "naam": "Poyukecon Winter Night",
-      "organisator": null,
+      "organisator": "Poyukécon",
       "plaats": "Wateringen",
       "provincie": "Zuid-Holland",
       "locatie": "Velo sporthal",
@@ -1661,19 +1661,19 @@
         "early": "15:00"
       },
       "entree": {
-        "normaal": null,
-        "early": null,
-        "kind": "vanaf 5,11 euro volgens de agenda van Pokeradar"
+        "normaal": "5,00",
+        "early": "10,00",
+        "kind": "prijzen inclusief servicekosten, VIP inclusief goodiebag"
       },
       "standhouders": "meer dan 150 tafels",
       "graded": null,
-      "tickets": null,
+      "tickets": "https://poyukecon.nl/",
       "site": "https://poyukecon.nl/",
-      "bron": "https://www.pokeradar.nl/evenement/poyukecon-winter-night-wateringen-19-december-2026",
-      "gecontroleerd": "2026-11-09",
-      "status": "onder voorbehoud",
+      "bron": "https://poyukecon.nl/",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Velo sporthal, Wateringen. Volgens de agenda van Pokeradar staan er meer dan 150 tafels. Een avondeditie, van 16:00 tot 21:00 uur."
+      "omschrijving": "Avondbeurs in Sporthal Velo in Wateringen, van 16:00 tot 21:00 uur. Met een VIP-ticket ben je er vanaf 15:00 en krijg je een goodiebag. Volgens de agenda van Pokeradar meer dan 150 tafels."
     },
     {
       "id": "cardview-hoorn",
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "con-la-plaza-tolbert",
-      "naam": "Con La Plaza",
+      "naam": "Con La Posta",
       "organisator": null,
       "plaats": "Tolbert",
       "provincie": "Groningen",
@@ -1733,19 +1733,19 @@
         "early": "09:00"
       },
       "entree": {
-        "normaal": null,
-        "early": null,
-        "kind": "vanaf 11,00 euro volgens de agenda van Pokeradar"
+        "normaal": "10,00",
+        "early": "15,00",
+        "kind": "dagprijs (VIP alleen nog op 22 december); kids 5 t/m 15 jaar 8,50 euro, onder 5 jaar gratis; tweedaagse ticket 18 euro"
       },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
+      "tickets": "https://www.conlaplaza.nl/tickets.html",
       "site": "https://www.conlaplaza.nl/",
-      "bron": "https://www.pokeradar.nl/evenement/con-la-plaza-tolbert-21-december-2026",
-      "gecontroleerd": "2026-11-09",
-      "status": "onder voorbehoud",
+      "bron": "https://www.conlaplaza.nl/tickets.html",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Posta7, Tolbert. Een tweedaags evenement met ook andere verzamelhobby's; er zijn kinder- en weekendtickets."
+      "omschrijving": "Tweedaags evenement in Posta7 in Tolbert met een TCG- en Pokemon-plein naast cosplay, retro gaming en artists. VIP is een uur eerder binnen (vanaf 09:00) en krijgt een goodiebag."
     },
     {
       "id": "cardview-voorschoten",
@@ -2245,11 +2245,11 @@
     {
       "id": "tcg-master-expo-classic-christmas-countdown-eemnes",
       "naam": "TCG Master Expo Classic (Christmas Countdown)",
-      "organisator": null,
+      "organisator": "TCG Master Expo",
       "plaats": "Eemnes",
       "provincie": "Utrecht",
       "locatie": "Huis van Eemnes",
-      "adres": null,
+      "adres": "Noordersingel 4, 3755 EZ Eemnes",
       "datums": [
         {
           "start": "2026-12-20"
@@ -2258,19 +2258,23 @@
       "reeks": null,
       "tijden": {
         "open": "11:00",
-        "sluit": null,
+        "sluit": "17:00",
         "early": "10:00"
       },
-      "entree": null,
+      "entree": {
+        "normaal": "8,99",
+        "early": "12,99",
+        "kind": "kinderen tot en met 4 jaar gratis"
+      },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
+      "tickets": "https://shop.weeztix.com/78af9efe-a461-11f0-a9cb-7e126431635e/tickets",
       "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/tcg-master-expo-classic-christmas-countdown-eemnes-20-december-2026",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "bron": "https://shop.weeztix.com/78af9efe-a461-11f0-a9cb-7e126431635e/tickets",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Huis van Eemnes, Eemnes."
+      "omschrijving": "Kerstbeurs van TCG Master Expo in het Huis van Eemnes. VIP vanaf 10:00, regulier van 11:00 tot 17:00."
     },
     {
       "id": "tcg-united-rotterdam",
@@ -3436,36 +3440,6 @@
       "omschrijving": "TCG-beurs in Sporthal het Activum, Hoogeveen."
     },
     {
-      "id": "disgomon-beurs-woudenberg",
-      "naam": "DisGoMon beurs",
-      "organisator": null,
-      "plaats": "Woudenberg",
-      "provincie": "Utrecht",
-      "locatie": "Sportcomplex \"De Camp\"",
-      "adres": null,
-      "datums": [
-        {
-          "start": "2027-06-12"
-        }
-      ],
-      "reeks": null,
-      "tijden": {
-        "open": "10:00",
-        "sluit": null,
-        "early": null
-      },
-      "entree": null,
-      "standhouders": null,
-      "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/disgomon-beurs-woudenberg-12-juni-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
-      "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Sportcomplex \"De Camp\", Woudenberg."
-    },
-    {
       "id": "global-cardshow-nijkerk",
       "naam": "Global Cardshow",
       "organisator": null,
@@ -3495,6 +3469,177 @@
       "status": "onder voorbehoud",
       "uitgelicht": false,
       "omschrijving": "TCG-beurs in Nijkerk."
+    },
+    {
+      "id": "master-pullz-ulft",
+      "naam": "Master Pullz Ulft",
+      "organisator": "Master Pullz",
+      "plaats": "Ulft",
+      "provincie": "Gelderland",
+      "locatie": "DRU Industriepark, SSP-hal",
+      "adres": "Hutteweg 24, 7071 BV Ulft",
+      "datums": [
+        {
+          "start": "2027-01-17"
+        }
+      ],
+      "reeks": "Master Pullz houdt beurzen op wisselende plekken in Nederland",
+      "tijden": {
+        "open": "11:00",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "kinderen tot en met 4 jaar gratis"
+      },
+      "standhouders": "300 tafels",
+      "graded": null,
+      "tickets": "https://masterpullz.com/beurs/mp-ulft?tickets=1",
+      "site": "https://masterpullz.com/",
+      "bron": "https://masterpullz.com/beurs/mp-ulft",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Eerste Master Pullz in de Achterhoek, in een voormalige ijzergieterij op het DRU Industriepark. VIP vanaf 10:00, regulier vanaf 11:00. Gratis parkeren."
+    },
+    {
+      "id": "master-pullz-hardenberg",
+      "naam": "Master Pullz Hardenberg",
+      "organisator": "Master Pullz",
+      "plaats": "Hardenberg",
+      "provincie": "Overijssel",
+      "locatie": "Evenementenhal Hardenberg, hal 5",
+      "adres": "Energieweg 2, 7772 TV Hardenberg",
+      "datums": [
+        {
+          "start": "2027-01-31"
+        }
+      ],
+      "reeks": "Master Pullz houdt beurzen op wisselende plekken in Nederland",
+      "tijden": {
+        "open": "11:00",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "kinderen tot en met 4 jaar gratis"
+      },
+      "standhouders": "300 tafels",
+      "graded": null,
+      "tickets": "https://masterpullz.com/beurs/hardenberg?tickets=1",
+      "site": "https://masterpullz.com/",
+      "bron": "https://masterpullz.com/beurs/hardenberg",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Master Pullz in de Evenementenhal Hardenberg. VIP vanaf 10:00, regulier vanaf 11:00. Gratis parkeren."
+    },
+    {
+      "id": "tcg-beurs-clinge",
+      "naam": "TCG Beurs Clinge",
+      "organisator": null,
+      "plaats": "Clinge",
+      "provincie": "Zeeland",
+      "locatie": "Malpertuus",
+      "adres": "Malpertuuslaan 6, Clinge",
+      "datums": [
+        {
+          "start": "2027-01-17"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:00",
+        "sluit": "17:00",
+        "early": null
+      },
+      "entree": {
+        "normaal": "3,00",
+        "early": null,
+        "kind": "kinderen onder 12 jaar gratis onder begeleiding, volgens de agenda van Pokeradar"
+      },
+      "standhouders": "ongeveer 40 tafels",
+      "graded": null,
+      "tickets": null,
+      "site": null,
+      "bron": "https://www.pokeradar.nl/evenement/tcg-beurs-clinge-17-januari-2027",
+      "gecontroleerd": "2026-12-08",
+      "status": "onder voorbehoud",
+      "uitgelicht": false,
+      "omschrijving": "Tweede TCG-beurs van Zeeuws-Vlaanderen, in het Malpertuus in Clinge."
+    },
+    {
+      "id": "cardz-diest",
+      "naam": "Cardz",
+      "organisator": "Partyfixerz",
+      "plaats": "Diest",
+      "provincie": "Belgie",
+      "land": "BE",
+      "locatie": "CC Den Amer",
+      "adres": "Nijverheidslaan 24, Diest",
+      "datums": [
+        {
+          "start": "2027-01-31"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:00",
+        "sluit": "16:00",
+        "early": null
+      },
+      "entree": {
+        "normaal": "5,00",
+        "early": "6,00",
+        "kind": "5 euro is de online prijs; early access-ticket 6 euro; kinderen onder 12 jaar gratis"
+      },
+      "standhouders": "meer dan 75 standhouders",
+      "graded": null,
+      "tickets": "https://www.facebook.com/events/1149809781193347/",
+      "site": "https://www.facebook.com/events/1149809781193347/",
+      "bron": "https://www.facebook.com/events/1149809781193347/",
+      "gecontroleerd": "2026-12-08",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "TCG-beurs in CC Den Amer in Diest, voor Pokemon, One Piece, Lorcana en andere TCG's. Grote gratis parking voor de deur. Aangemeld door de organisator zelf."
+    },
+    {
+      "id": "tcg-united-delft",
+      "naam": "TCG UNITED",
+      "organisator": null,
+      "plaats": "Delft",
+      "provincie": "Zuid-Holland",
+      "locatie": "Winkelcentrum De Hoven",
+      "adres": "Troelstralaan 71, 2624 ET Delft",
+      "datums": [
+        {
+          "start": "2027-01-30"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:00",
+        "sluit": "17:00",
+        "early": null
+      },
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "gratis entree volgens de agenda van Pokeradar"
+      },
+      "standhouders": "meer dan 100 stands",
+      "graded": null,
+      "tickets": null,
+      "site": null,
+      "bron": "https://www.pokeradar.nl/evenement/tcg-united-delft-30-januari-2027",
+      "gecontroleerd": "2026-12-08",
+      "status": "onder voorbehoud",
+      "uitgelicht": false,
+      "omschrijving": "Derde editie van TCG UNITED, in Winkelcentrum De Hoven in Delft. Volgens de agenda van Pokeradar meer dan 100 stands en gratis entree."
     }
   ]
 }
