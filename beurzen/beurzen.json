@@ -11,7 +11,7 @@
     "gecontroleerd": "Datum waarop jij deze regel voor het laatst hebt nagelopen. Staat zichtbaar op de kaart, dat is precies wat de concurrentie niet doet.",
     "land": "Alleen invullen voor een beurs buiten Nederland, als landcode (BE). Provincie wordt dan 'Belgie' voor het filter."
   },
-  "laatst_bijgewerkt": "2026-12-08",
+  "laatst_bijgewerkt": "2026-12-14",
   "vindplaatsen": [
     {
       "naam": "Collectors Garden",
@@ -108,7 +108,7 @@
     {
       "id": "creijns-trade-day-leerdam",
       "naam": "Creijn's Fun Day (eindejaarseditie)",
-      "organisator": "Creijn's",
+      "organisator": "Creijn",
       "plaats": "Leerdam",
       "provincie": "Utrecht",
       "locatie": "Creijn's Fun Day",
@@ -125,19 +125,19 @@
         "early": null
       },
       "entree": {
-        "normaal": null,
+        "normaal": "3,00",
         "early": null,
-        "kind": "vanaf 3,00 euro aan de deur, met tijdsloten, volgens de agenda van Pokeradar"
+        "kind": "aan de deur, met tijdsloten"
       },
       "standhouders": null,
       "graded": null,
       "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/creijns-fun-day-eindejaarseditie-leerdam-27-december-2026",
-      "gecontroleerd": "2026-11-09",
-      "status": "onder voorbehoud",
+      "site": "https://www.instagram.com/creijn/",
+      "bron": "https://www.instagram.com/p/DggBcAYOzy3/",
+      "gecontroleerd": "2026-12-14",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "Ruil- en handelsdag bij Creijn's Fun Day in Leerdam. Entree aan de deur, met tijdsloten door de dag."
+      "omschrijving": "Eindejaarseditie van Creijn's Fun Day in Leerdam, na een eerste editie met ruim 150 bezoekers. Geselecteerde standhouders met Pokemon-kaarten en slabs, One Piece en Funko's, en je kunt er kaarten laten graden. Entree 3 euro, met tijdsloten. Gratis parkeren rond het terrein; station Leerdam ligt op tien minuten lopen."
     },
     {
       "id": "pokemon-beurs-venray",
@@ -1264,7 +1264,7 @@
     {
       "id": "xclusive-collectors-rosmalen",
       "naam": "Xclusive Collectors Event (Kerstspecial)",
-      "organisator": null,
+      "organisator": "Xclusive Collectors Event",
       "plaats": "Rosmalen",
       "provincie": "Noord-Brabant",
       "locatie": "Autotron Rosmalen",
@@ -1278,22 +1278,22 @@
       "tijden": {
         "open": "11:00",
         "sluit": "16:00",
-        "early": null
+        "early": "10:00"
       },
       "entree": {
-        "normaal": null,
-        "early": null,
-        "kind": "vanaf 6,00 euro volgens de agenda van Pokeradar"
+        "normaal": "6,00",
+        "early": "10,00",
+        "kind": "online actieprijs (normaal 10 euro, VIP 15 euro); kinderen t/m 8 jaar gratis met kidsticket, 9 t/m 12 jaar 2,50 euro"
       },
       "standhouders": "ongeveer 185 tafels",
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/xclusive-collectors-event-kerstspecial-rosmalen-26-december-2026",
-      "gecontroleerd": "2026-10-30",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.xclusivecollectorsevent.nl/beurzen/rosmalen-kerst-2026/tickets/",
+      "site": "https://www.xclusivecollectorsevent.nl/",
+      "bron": "https://www.xclusivecollectorsevent.nl/beurzen/rosmalen-kerst-2026/",
+      "gecontroleerd": "2026-12-14",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Autotron Rosmalen, Rosmalen. Volgens de agenda van Pokeradar staan er ongeveer 185 tafels."
+      "omschrijving": "Kerstspecial van Xclusive Collectors Event op tweede kerstdag in Autotron Rosmalen, met ongeveer 185 tafels. Met een VIP-ticket ben je een uur eerder binnen, om 10:00 uur."
     },
     {
       "id": "veluwe-tcg-expo-hierden",
@@ -2712,7 +2712,7 @@
     {
       "id": "xclusive-collectors-event-hilversum",
       "naam": "Xclusive Collectors Event Hilversum",
-      "organisator": null,
+      "organisator": "Xclusive Collectors Event",
       "plaats": "Hilversum",
       "provincie": "Noord-Holland",
       "locatie": "Dudok Arena",
@@ -2725,19 +2725,23 @@
       "reeks": null,
       "tijden": {
         "open": "11:00",
-        "sluit": null,
+        "sluit": "17:00",
         "early": "10:00"
       },
-      "entree": null,
+      "entree": {
+        "normaal": "10,00",
+        "early": "15,00",
+        "kind": "kinderen t/m 8 jaar gratis met kidsticket, 9 t/m 12 jaar 2,50 euro"
+      },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/xclusive-collectors-event-hilversum-7-februari-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.xclusivecollectorsevent.nl/beurzen/hilversum-februari-2027/",
+      "site": "https://www.xclusivecollectorsevent.nl/",
+      "bron": "https://www.xclusivecollectorsevent.nl/beurzen/hilversum-februari-2027/",
+      "gecontroleerd": "2026-12-14",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Dudok Arena, Hilversum."
+      "omschrijving": "Beurs van Xclusive Collectors Event in de Dudok Arena in Hilversum. Met een VIP-ticket ben je een uur eerder binnen, om 10:00 uur."
     },
     {
       "id": "con-nxt-roelofarendsveen-2027",
@@ -3640,6 +3644,41 @@
       "status": "onder voorbehoud",
       "uitgelicht": false,
       "omschrijving": "Derde editie van TCG UNITED, in Winkelcentrum De Hoven in Delft. Volgens de agenda van Pokeradar meer dan 100 stands en gratis entree."
+    },
+    {
+      "id": "tcg-expo-noordwijk",
+      "naam": "TCG Expo",
+      "organisator": null,
+      "plaats": "Noordwijk",
+      "provincie": "Zuid-Holland",
+      "locatie": "Van der Valk Palace Hotel Noordwijk",
+      "adres": "Pickeplein 8, 2202 CL Noordwijk",
+      "datums": [
+        {
+          "start": "2027-01-16",
+          "eind": "2027-01-17"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": "17:00",
+        "early": null
+      },
+      "entree": {
+        "normaal": "10,00",
+        "early": null,
+        "kind": "kinderen 6 t/m 12 jaar 5,00 euro, volgens de agenda van Pokeradar"
+      },
+      "standhouders": "24 standhouders",
+      "graded": true,
+      "tickets": null,
+      "site": null,
+      "bron": "https://www.pokeradar.nl/evenement/tcg-expo-noordwijk-16-januari-2027",
+      "gecontroleerd": "2026-12-14",
+      "status": "onder voorbehoud",
+      "uitgelicht": false,
+      "omschrijving": "Tweedaagse TCG-beurs in het Van der Valk Palace Hotel in Noordwijk, met een ruilzone en een inleverpunt voor PSA, Beckett en CGC. Volgens de agenda van Pokeradar op zaterdag van 17:00 tot 22:00 uur en op zondag van 11:00 tot 17:00 uur."
     }
   ]
 }

@@ -1,15 +1,16 @@
-/* MintArca-promo, eigen merk van de makers van deze site.
+/* MintArca-promo, eigen merk van de makers van deze site. Sinds 15 dec 2026: lancering The Arca.
  * Desktop: kaart in het midden met donkere achtergrond. Mobiel: compacte balk onderaan
  * (geen schermvullende pop-up, Google straft dat af op mobiel).
  * Verschijnt na 40% scrollen of 20 seconden, nooit tijdens de cookiebanner.
  * Weggeklikt: 7 dagen stil. Geklikt: 30 dagen stil.
  */
 (function () {
-  var KEY = 'smp_promo_until';
+  var KEY = 'smp_promo_arca_until'; // nieuwe sleutel: wie de Guard-pop-up wegklikte, ziet de Arca een keer
   var SKIP = /^\/(disclaimer|privacyverklaring|contact|bedankt|bedankt-nieuwsbrief|404|hoe-wij-werken)(\.html)?$/;
   var CAMP = encodeURIComponent((location.pathname.replace(/\.html$/, '').replace(/^\/|\/$/g, '') || 'home').replace(/\//g, '-'));
-  var URL = 'https://mintarca.com/discount/WELCOME10?redirect=%2Fnl%2Fcollections%2Fall' +
-    '&utm_source=startmetpokemon&utm_medium=popup&utm_campaign=' + CAMP;
+  var UTM = '?utm_source=startmetpokemon&utm_medium=popup&utm_campaign=' + CAMP;
+  var URL = 'https://mintarca.com/nl/collections/the-arca' + UTM + '&utm_content=popup-arca';
+  var URL_GUARD = 'https://mintarca.com/nl/products/guard' + UTM + '&utm_content=popup-guard';
 
   function now() { return Date.now(); }
   function blocked() { try { return parseInt(localStorage.getItem(KEY) || '0', 10) > now(); } catch (e) { return false; } }
@@ -31,7 +32,7 @@
       '#smp-promo.is-on{opacity:1}',
       '#smp-promo .pr-card{position:relative;display:grid;grid-template-columns:300px 1fr;width:760px;max-width:100%;background:#F4F3F0;color:#111;border-radius:8px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:translateY(16px) scale(.98);transition:transform .35s ease}',
       '#smp-promo.is-on .pr-card{transform:none}',
-      '#smp-promo .pr-img{background:#ebeae6 url(/assets/guard-popup.webp) 50% 85%/cover no-repeat;min-height:380px}',
+      '#smp-promo .pr-img{background:#ebeae6 url(/assets/arca-popup.webp) 50% 60%/cover no-repeat;min-height:380px}',
       '#smp-promo .pr-body{padding:34px 34px 28px}',
       '#smp-promo .pr-label{font-size:.62rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#6b6e70;margin:0 0 12px}',
       '#smp-promo .pr-h{font-family:"DM Serif Display",Georgia,serif;font-size:2rem;line-height:1.1;margin:0 0 10px;font-weight:400;color:#111}',
@@ -45,6 +46,8 @@
       '#smp-promo .pr-code b{font-size:1rem;letter-spacing:.08em;color:#111}',
       '#smp-promo .pr-btn{display:block;text-align:center;background:#111;color:#fff;font-weight:600;font-size:1rem;padding:14px 18px;border-radius:999px;text-decoration:none}',
       '#smp-promo .pr-btn:hover{background:#333}',
+      '#smp-promo .pr-new{display:inline-block;background:#111;color:#fff;font-size:.6rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:4px 8px;border-radius:3px;margin:0 0 12px}',
+      '#smp-promo .pr-alt{display:block;text-align:center;margin:12px 0 0;font-size:.85rem;color:#3d3f41;text-decoration:underline;text-underline-offset:3px}',
       '#smp-promo .pr-no{display:block;margin:12px auto 0;background:none;border:0;color:#6b6e70;font-size:.82rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}',
       '#smp-promo .pr-x{position:absolute;top:10px;right:10px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.85);color:#111;font-size:22px;line-height:1;cursor:pointer}',
       /* mobiel: balk onderaan */
@@ -56,7 +59,7 @@
       '#smp-promo.is-mob .pr-label{font-size:.55rem;margin:0 0 4px}',
       '#smp-promo.is-mob .pr-h{font-size:1.1rem;margin:0 0 4px}',
       '#smp-promo.is-mob .pr-t{font-size:.78rem;margin:0 0 8px}',
-      '#smp-promo.is-mob ul,#smp-promo.is-mob .pr-sw,#smp-promo.is-mob .pr-code,#smp-promo.is-mob .pr-no{display:none}',
+      '#smp-promo.is-mob ul,#smp-promo.is-mob .pr-sw,#smp-promo.is-mob .pr-code,#smp-promo.is-mob .pr-no,#smp-promo.is-mob .pr-alt,#smp-promo.is-mob .pr-new{display:none}',
       '#smp-promo.is-mob .pr-btn{padding:9px 12px;font-size:.85rem}',
       '#smp-promo.is-mob .pr-x{top:6px;right:6px;width:28px;height:28px;font-size:18px;background:none}'
     ].join('');
@@ -72,15 +75,15 @@
     el.innerHTML =
       '<div class="pr-card">' +
         '<button type="button" class="pr-x" aria-label="Sluiten">&times;</button>' +
-        '<div class="pr-img" role="img" aria-label="PSA-slabs in een Guard-hoes"></div>' +
+        '<div class="pr-img" role="img" aria-label="The Arca: displaykoffer met drie PSA-slabs achter het venster"></div>' +
         '<div class="pr-body">' +
           '<p class="pr-label">Van de makers van deze site</p>' +
-          '<p class="pr-h">10% korting op je eerste Guards</p>' +
-          '<p class="pr-t">' + (mobile ? 'TPU-hoes voor je PSA-slab, vanaf &euro;7,95.' : 'Een flexibele TPU-hoes voor je PSA-slab. Beschermt tegen stoten en krassen, de voorkant blijft open.') + '</p>' +
-          '<ul><li>Vanaf &euro;7,95, 5 voor &euro;29,95</li><li>Verzonden vanuit Utrecht, binnen 1 tot 2 werkdagen</li><li>Gratis verzending in Nederland vanaf &euro;25</li></ul>' +
-          '<div class="pr-sw" aria-label="11 kleuren">' + SW + '</div>' +
-          '<div class="pr-code"><span>Jouw code</span><b>WELCOME10</b></div>' +
-          '<a class="pr-btn" href="' + URL + '" target="_blank" rel="sponsored noopener">Claim 10% korting</a>' +
+          (mobile ? '' : '<span class="pr-new">Nieuw</span>') +
+          '<p class="pr-h">' + (mobile ? 'Nieuw: The Arca' : 'The Arca: je slabs in het zicht, veilig achter slot') + '</p>' +
+          '<p class="pr-t">' + (mobile ? 'Displaykoffer voor PSA-slabs, vanaf &euro;55.' : 'Aluminium displaykoffer voor PSA-slabs. Je beste slabs achter het venster, de rest veilig in schuim eronder.') + '</p>' +
+          '<ul><li>2, 3 of 4 slabs in het venster, 24 tot 48 in schuim</li><li>Afsluitbaar met een TSA-cijferslot</li><li>Arca 2 &euro;55, Arca 3 &euro;75, Arca 4 &euro;95</li><li>Gratis verzending in Nederland, vanuit Utrecht</li></ul>' +
+          '<a class="pr-btn" href="' + URL + '" target="_blank" rel="sponsored noopener">Bekijk The Arca</a>' +
+          '<a class="pr-alt" href="' + URL_GUARD + '" target="_blank" rel="sponsored noopener">Alleen een hoes per slab? Guard vanaf &euro;7,95</a>' +
           '<button type="button" class="pr-no">Nee, bedankt</button>' +
         '</div>' +
       '</div>';
@@ -88,7 +91,7 @@
     el.querySelector('.pr-x').addEventListener('click', close);
     el.querySelector('.pr-no').addEventListener('click', close);
     el.addEventListener('click', function (e) { if (e.target === el) close(); });
-    el.querySelector('.pr-btn').addEventListener('click', function () { snooze(30); hide(); });
+    Array.prototype.forEach.call(el.querySelectorAll('.pr-btn,.pr-alt'), function (a) { a.addEventListener('click', function () { snooze(30); hide(); }); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && shown) close(); });
     document.body.appendChild(el);
   }
