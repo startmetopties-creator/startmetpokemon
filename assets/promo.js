@@ -3,14 +3,47 @@
  * (geen schermvullende pop-up, Google straft dat af op mobiel).
  * Verschijnt na 40% scrollen of 20 seconden, nooit tijdens de cookiebanner.
  * Weggeklikt: 7 dagen stil. Geklikt: 30 dagen stil.
+ * Sinds 19 dec 2026: boodschap per soort pagina (V hieronder), elk met eigen utm_content.
+ *   grading = /grading/* en module 2: lezers die (bijna) slabs hebben -> Guard eerst
+ *   sets    = /sets/*, release-kalender, setlijsten: net geopend -> "Goede kaart getrokken?" -> Arca, alt naar de gids
+ *   arca    = de rest (ook bewaren, home): The Arca zoals sinds 15 dec
  */
 (function () {
   var KEY = 'smp_promo_arca_until'; // nieuwe sleutel: wie de Guard-pop-up wegklikte, ziet de Arca een keer
   var SKIP = /^\/(disclaimer|privacyverklaring|contact|bedankt|bedankt-nieuwsbrief|404|hoe-wij-werken)(\.html)?$/;
   var CAMP = encodeURIComponent((location.pathname.replace(/\.html$/, '').replace(/^\/|\/$/g, '') || 'home').replace(/\//g, '-'));
   var UTM = '?utm_source=startmetpokemon&utm_medium=popup&utm_campaign=' + CAMP;
-  var URL = 'https://mintarca.com/nl/collections/the-arca' + UTM + '&utm_content=popup-arca';
-  var URL_GUARD = 'https://mintarca.com/nl/products/guard' + UTM + '&utm_content=popup-guard';
+  var ARCA = 'https://mintarca.com/nl/collections/the-arca' + UTM;
+  var GUARD = 'https://mintarca.com/nl/products/guard' + UTM;
+  var P = location.pathname;
+  var SOORT = /^\/(grading\/|module-2)/.test(P) && !/goede-kaart-getrokken/.test(P) ? 'grading'
+    : /^\/(sets\/|kopen\/release-kalender|downloads\/setlijsten|grading\/goede-kaart-getrokken)/.test(P) ? 'sets' : 'arca';
+  var V = {
+    arca: {
+      img: '/assets/arca-popup.webp', imgAlt: 'The Arca: displaykoffer met drie PSA-slabs achter het venster', nieuw: true,
+      h: 'The Arca: je slabs in het zicht, veilig achter slot', hMob: 'Nieuw: The Arca',
+      t: 'Aluminium displaykoffer voor PSA-slabs. Je beste slabs achter het venster, de rest veilig in schuim eronder.', tMob: 'Displaykoffer voor PSA-slabs, vanaf &euro;55.',
+      li: ['2, 3 of 4 slabs in het venster, 24 tot 48 in schuim', 'Afsluitbaar met een TSA-cijferslot', 'Arca 2 &euro;55, Arca 3 &euro;75, Arca 4 &euro;95', 'Gratis verzending in Nederland'],
+      btn: 'Bekijk The Arca', url: ARCA + '&utm_content=popup-arca',
+      alt: 'Alleen een hoes per slab? Guard vanaf &euro;7,95', altUrl: GUARD + '&utm_content=popup-guard'
+    },
+    grading: {
+      img: '/assets/guard-popup.webp', imgAlt: 'Guard: TPU-hoes om een PSA-slab', sw: true,
+      h: 'Slabs onderweg? Houd ze krasvrij vanaf dag &eacute;&eacute;n', hMob: 'Slabs onderweg?',
+      t: 'Het plastic van een slab krast sneller dan je denkt. De Guard vangt stoten op als slabs tegen elkaar schuiven.', tMob: 'De Guard houdt je slabs krasvrij. Vanaf &euro;5,50.',
+      li: ['Flexibele TPU-hoes voor PSA-slabs', 'Open voorkant, label en kaart blijven zichtbaar', '1 voor &euro;7,95, 5 voor &euro;29,95, 10 voor &euro;55', 'Gratis verzending in Nederland vanaf &euro;25'],
+      btn: 'Bekijk de Guard', url: GUARD + '&utm_content=popup-grading-guard',
+      alt: 'Meer slabs? Bekijk The Arca, displaykoffer vanaf &euro;55', altUrl: ARCA + '&utm_content=popup-grading-arca'
+    },
+    sets: {
+      img: '/assets/arca-popup.webp', imgAlt: 'The Arca: displaykoffer met drie PSA-slabs achter het venster',
+      h: 'Goede kaart getrokken? Geef hem een plek', hMob: 'Goede kaart getrokken?',
+      t: 'Laat hem graden en zet de slab achter glas. The Arca is onze displaykoffer voor PSA-slabs, met plek voor de rest eronder.', tMob: 'Geef je slab een plek in The Arca, vanaf &euro;55.',
+      li: ['2, 3 of 4 slabs in het venster, 24 tot 48 in schuim', 'Afsluitbaar met een TSA-cijferslot', 'Arca 2 &euro;55, Arca 3 &euro;75, Arca 4 &euro;95'],
+      btn: 'Bekijk The Arca', url: ARCA + '&utm_content=popup-sets-arca',
+      alt: 'Eerst graden? Zo pak je een goede trek aan', altUrl: '/grading/goede-kaart-getrokken', intern: true
+    }
+  }[SOORT];
 
   function now() { return Date.now(); }
   function blocked() { try { return parseInt(localStorage.getItem(KEY) || '0', 10) > now(); } catch (e) { return false; } }
@@ -32,7 +65,7 @@
       '#smp-promo.is-on{opacity:1}',
       '#smp-promo .pr-card{position:relative;display:grid;grid-template-columns:300px 1fr;width:760px;max-width:100%;background:#F4F3F0;color:#111;border-radius:8px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5);transform:translateY(16px) scale(.98);transition:transform .35s ease}',
       '#smp-promo.is-on .pr-card{transform:none}',
-      '#smp-promo .pr-img{background:#ebeae6 url(/assets/arca-popup.webp) 50% 60%/cover no-repeat;min-height:380px}',
+      '#smp-promo .pr-img{background:#ebeae6 url(' + V.img + ') 50% 60%/cover no-repeat;min-height:380px}',
       '#smp-promo .pr-body{padding:34px 34px 28px}',
       '#smp-promo .pr-label{font-size:.62rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:#6b6e70;margin:0 0 12px}',
       '#smp-promo .pr-h{font-family:"DM Serif Display",Georgia,serif;font-size:2rem;line-height:1.1;margin:0 0 10px;font-weight:400;color:#111}',
@@ -75,15 +108,16 @@
     el.innerHTML =
       '<div class="pr-card">' +
         '<button type="button" class="pr-x" aria-label="Sluiten">&times;</button>' +
-        '<div class="pr-img" role="img" aria-label="The Arca: displaykoffer met drie PSA-slabs achter het venster"></div>' +
+        '<div class="pr-img" role="img" aria-label="' + V.imgAlt + '"></div>' +
         '<div class="pr-body">' +
           '<p class="pr-label">Van de makers van deze site</p>' +
-          (mobile ? '' : '<span class="pr-new">Nieuw</span>') +
-          '<p class="pr-h">' + (mobile ? 'Nieuw: The Arca' : 'The Arca: je slabs in het zicht, veilig achter slot') + '</p>' +
-          '<p class="pr-t">' + (mobile ? 'Displaykoffer voor PSA-slabs, vanaf &euro;55.' : 'Aluminium displaykoffer voor PSA-slabs. Je beste slabs achter het venster, de rest veilig in schuim eronder.') + '</p>' +
-          '<ul><li>2, 3 of 4 slabs in het venster, 24 tot 48 in schuim</li><li>Afsluitbaar met een TSA-cijferslot</li><li>Arca 2 &euro;55, Arca 3 &euro;75, Arca 4 &euro;95</li><li>Gratis verzending in Nederland, vanuit Utrecht</li></ul>' +
-          '<a class="pr-btn" href="' + URL + '" target="_blank" rel="sponsored noopener">Bekijk The Arca</a>' +
-          '<a class="pr-alt" href="' + URL_GUARD + '" target="_blank" rel="sponsored noopener">Alleen een hoes per slab? Guard vanaf &euro;7,95</a>' +
+          (mobile || !V.nieuw ? '' : '<span class="pr-new">Nieuw</span>') +
+          '<p class="pr-h">' + (mobile ? V.hMob : V.h) + '</p>' +
+          '<p class="pr-t">' + (mobile ? V.tMob : V.t) + '</p>' +
+          '<ul><li>' + V.li.join('</li><li>') + '</li></ul>' +
+          (V.sw ? '<div class="pr-sw" aria-label="11 kleuren">' + SW + '</div>' : '') +
+          '<a class="pr-btn" href="' + V.url + '" target="_blank" rel="sponsored noopener">' + V.btn + '</a>' +
+          '<a class="pr-alt" href="' + V.altUrl + '"' + (V.intern ? '' : ' target="_blank" rel="sponsored noopener"') + '>' + V.alt + '</a>' +
           '<button type="button" class="pr-no">Nee, bedankt</button>' +
         '</div>' +
       '</div>';

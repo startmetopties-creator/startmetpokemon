@@ -71,9 +71,16 @@
   function loadPromo() {
     var bf = Date.now() < Date.parse('2026-12-06T23:59:59+01:00');
     var s = document.createElement('script');
-    s.src = bf ? '/assets/bf.js?v=20261202ship' : '/assets/promo.js?v=20261215arca';
+    s.src = bf ? '/assets/bf.js?v=20261202ship' : '/assets/promo.js?v=20261219soort';
     s.defer = true;
     document.body.appendChild(s);
+    // Kerststrook The Arca t/m ma 21 dec 2026 23:59, daarna vanzelf weg.
+    if (Date.now() < Date.parse('2026-12-21T23:59:59+01:00')) {
+      var k = document.createElement('script');
+      k.src = '/assets/kerst.js?v=20261219';
+      k.defer = true;
+      document.body.appendChild(k);
+    }
   }
 
   // Klikmeting richting MintArca: per pagina en per plek (blok, popup, tekstlink).
@@ -84,7 +91,7 @@
       if (!a || typeof window.gtag !== 'function') return;
       var q = {};
       try { new URL(a.href).searchParams.forEach(function (v, k) { q[k] = v; }); } catch (err) {}
-      var plek = a.closest('.maker-block') ? 'blok' : (q.utm_medium === 'popup' || q.utm_medium === 'pill' ? q.utm_medium : 'tekst');
+      var plek = a.closest('.maker-block') ? 'blok' : (q.utm_medium === 'popup' || q.utm_medium === 'pill' || q.utm_medium === 'strook' ? q.utm_medium : 'tekst');
       window.gtag('event', 'mintarca_click', {
         pagina: location.pathname,
         plek: plek,

@@ -1,4 +1,5 @@
-"""Zet op elke setpagina een korte alinea "getrokken?" boven de disclaimer, tussen markers.
+"""Zet op elke setpagina een korte alinea "getrokken?" tussen markers: direct onder de sectie
+chase cards als die er is (sinds 19 dec 2026), anders boven de disclaimer.
 
 Waarom (plan lezers naar MintArca, spoor C2, 8 december 2026): de setpagina's trekken
 het meeste verkeer, maar die lezers hebben nog geen slab. Deze alinea brengt ze bij de
@@ -52,10 +53,15 @@ for serie in d['series']:
         naam = s['name'].replace('\u2014', '-')  # zoals in de h1 (HS-Triumphant), geen em-dash op de site
         slug = page.strip('/').replace('sets/', '')
         blok = f'{START}\n    <div class="prose">\n      {tekst(naam, (s.get("releaseDate") or "") >= GRENS, slug, mag_link)}\n    </div>\n    {END}\n'
-        anker = '    <aside class="disclaimer">'
-        if zonder.count(anker) != 1:
-            print('overgeslagen (geen disclaimer):', page); continue
-        nieuw = zonder.replace(anker, '    ' + blok + '\n' + anker)
+        # Sinds 19 dec 2026: direct onder de chase cards (daar lees je "getrokken?"), anders boven de disclaimer.
+        m = re.search(r'id="chase-cards".*?\n(    <h2 )', zonder, flags=re.S)
+        if m:
+            nieuw = zonder[:m.start(1)] + '    ' + blok + '\n' + zonder[m.start(1):]
+        else:
+            anker = '    <aside class="disclaimer">'
+            if zonder.count(anker) != 1:
+                print('overgeslagen (geen disclaimer):', page); continue
+            nieuw = zonder.replace(anker, '    ' + blok + '\n' + anker)
         if nieuw != html:
             n += 1
             if not DRY:

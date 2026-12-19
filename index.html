@@ -1314,7 +1314,24 @@
         <p>Aluminium koffer voor PSA-slabs. 2 tot 4 slabs achter het venster, 24 tot 48 op slot in het schuim eronder. Vanaf &euro;55.</p>
         <span class="pillar-more">Bekijk The Arca →</span>
       </a>
+      <a href="/sets/flowing-fists" class="pillar-card" id="uitgelicht-ff" hidden style="display:none">
+        <span class="pillar-tag">Volgende set</span>
+        <h3>Flowing Fists</h3>
+        <p>Mega Lucario Z ex, op 6 februari in de winkel. Wat al bekend is, de chase cards uit Japan en de prerelease vanaf 23 januari.</p>
+        <span class="pillar-more">Naar de gids →</span>
+      </a>
     </div>
+    <script>
+      /* Na kerst (vanaf 26 dec 2026) wisselt de Arca-kaart vanzelf naar Flowing Fists. */
+      (function () {
+        if (Date.now() < Date.parse('2026-12-26T00:00:00+01:00')) return;
+        var ff = document.getElementById('uitgelicht-ff');
+        var arca = ff && ff.previousElementSibling;
+        if (!ff || !arca) return;
+        arca.hidden = true; arca.style.display = 'none';
+        ff.hidden = false; ff.style.display = '';
+      })();
+    </script>
   </div>
 </section>
 

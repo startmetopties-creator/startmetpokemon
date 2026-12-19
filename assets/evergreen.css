@@ -1049,3 +1049,12 @@ footer a:hover { color: var(--text-muted); }
   .maker-block .maker-btn { flex: 1 1 100%; text-align: center; }
 }
 
+
+/* ---------- TOOL-CTA (sinds 19 dec 2026: rekenhulp hoog op de PSA- en grading-pagina's) ---------- */
+.tool-cta { max-width: var(--measure); margin: 0 0 40px; padding: 22px 26px; background: var(--surface); border: 1px solid var(--accent-soft); border-radius: 6px; display: flex; align-items: center; gap: 18px 28px; flex-wrap: wrap; }
+.tool-cta .tc-body { flex: 1 1 320px; }
+.tool-cta .tc-label { font-size: 0.62rem; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+.tool-cta .tc-h { font-size: 1.1rem; font-weight: 700; margin: 0 0 4px; color: var(--text); }
+.tool-cta .tc-t { font-size: 0.9375rem; color: var(--text-muted); margin: 0; line-height: 1.55; }
+.tool-cta .tc-btn { display: inline-block; background: var(--accent); color: #0A0E17; font-weight: 700; font-size: 0.95rem; padding: 11px 20px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+.tool-cta .tc-btn:hover { opacity: 0.9; text-decoration: none; }
