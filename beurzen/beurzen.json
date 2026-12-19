@@ -11,7 +11,7 @@
     "gecontroleerd": "Datum waarop jij deze regel voor het laatst hebt nagelopen. Staat zichtbaar op de kaart, dat is precies wat de concurrentie niet doet.",
     "land": "Alleen invullen voor een beurs buiten Nederland, als landcode (BE). Provincie wordt dan 'Belgie' voor het filter."
   },
-  "laatst_bijgewerkt": "2026-12-14",
+  "laatst_bijgewerkt": "2026-12-19",
   "vindplaatsen": [
     {
       "naam": "Collectors Garden",
@@ -1507,7 +1507,7 @@
     },
     {
       "id": "de-kleine-beurs-groningen",
-      "naam": "De Kleine Beurs (eerste editie)",
+      "naam": "De Kleine Beurs",
       "organisator": null,
       "plaats": "Groningen",
       "provincie": "Groningen",
@@ -1516,6 +1516,9 @@
       "datums": [
         {
           "start": "2026-11-14"
+        },
+        {
+          "start": "2027-02-13"
         }
       ],
       "reeks": null,
@@ -1524,20 +1527,16 @@
         "sluit": "15:00",
         "early": null
       },
-      "entree": {
-        "normaal": "2,50",
-        "early": null,
-        "kind": "contant of digitaal betalen, volgens de agenda van Pokeradar"
-      },
-      "standhouders": "ongeveer 39 tafels",
+      "entree": null,
+      "standhouders": "ongeveer 40 tafels",
       "graded": null,
       "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/eerste-editie-tcg-beurs-de-kleine-beurs-groningen-14-november-2026",
-      "gecontroleerd": "2026-11-13",
+      "site": "https://www.instagram.com/de_kleine_beurs/",
+      "bron": "https://www.pokeradar.nl/evenement/de-kleine-beurs-valentijn-editie-groningen-13-februari-2027",
+      "gecontroleerd": "2026-12-19",
       "status": "onder voorbehoud",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Wijkcentrum Het Dok, Groningen. Volgens de agenda van Pokeradar staan er ongeveer 39 tafels."
+      "omschrijving": "TCG-beurs in Wijkcentrum Het Dok, Groningen, met ongeveer 40 tafels. Op 13 februari 2027 een Valentijn-editie; tickets en tijden volgen volgens de organisator vanaf januari."
     },
     {
       "id": "collectors-days-helmond",
@@ -2292,19 +2291,19 @@
       "reeks": null,
       "tijden": {
         "open": "11:00",
-        "sluit": null,
+        "sluit": "16:00",
         "early": null
       },
       "entree": null,
-      "standhouders": null,
+      "standhouders": "125+ stands",
       "graded": null,
       "tickets": null,
       "site": null,
       "bron": "https://www.pokeradar.nl/evenement/tcg-united-rotterdam-2-januari-2027",
-      "gecontroleerd": "2026-11-13",
+      "gecontroleerd": "2026-12-19",
       "status": "onder voorbehoud",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Winkelcentrum Keizerswaard, Rotterdam."
+      "omschrijving": "Tweede editie van TCG UNITED, in Winkelcentrum Keizerswaard in Rotterdam-Zuid. Volgens de agenda van Pokeradar meer dan 125 stands en gratis toegang."
     },
     {
       "id": "card-universe-leiderdorp",
@@ -3679,6 +3678,36 @@
       "status": "onder voorbehoud",
       "uitgelicht": false,
       "omschrijving": "Tweedaagse TCG-beurs in het Van der Valk Palace Hotel in Noordwijk, met een ruilzone en een inleverpunt voor PSA, Beckett en CGC. Volgens de agenda van Pokeradar op zaterdag van 17:00 tot 22:00 uur en op zondag van 11:00 tot 17:00 uur."
+    },
+    {
+      "id": "winter-wonderland-tcg-dag-rotterdam",
+      "naam": "Winter Wonderland TCG Dag",
+      "organisator": "Con-Con Nederland",
+      "plaats": "Rotterdam",
+      "provincie": "Zuid-Holland",
+      "locatie": "Rotterdam Ahoy (Winter Wonderland)",
+      "adres": "Ahoyweg 10, 3084 BA Rotterdam",
+      "datums": [
+        {
+          "start": "2026-12-28"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:00",
+        "sluit": "23:00",
+        "early": null
+      },
+      "entree": null,
+      "standhouders": null,
+      "graded": null,
+      "tickets": null,
+      "site": null,
+      "bron": "https://www.pokeradar.nl/evenement/winter-wonderland-tcg-dag-rotterdam-28-december-2026",
+      "gecontroleerd": "2026-12-19",
+      "status": "onder voorbehoud",
+      "uitgelicht": false,
+      "omschrijving": "TCG-dag van Con-Con binnen Winter Wonderland in Rotterdam Ahoy, met Pokémon, One Piece en Lorcana. Eén ticket geeft toegang tot de TCG Dag en de rest van Winter Wonderland."
     }
   ]
 }
