@@ -34,6 +34,7 @@ Kaartnamen en setnamen gebruiken we in het Engels, zoals ze in Nederland verkoch
 - [Pokemon-kaarten laten graden in Nederland](https://startmetpokemon.nl/grading/pokemon-kaarten-laten-graden): alle routes naast elkaar (PSA Frankfurt, CGC München, Beckett, inzendservices, kleine graders).
 - [Goede kaart getrokken](https://startmetpokemon.nl/grading/goede-kaart-getrokken): wat je doet met een topkaart, van sleeve tot slab.
 - [Slabs verzenden](https://startmetpokemon.nl/bewaren/slabs-verzenden): een gegradeerde kaart veilig inpakken en versturen.
+- [Displaykoffer voor slabs](https://startmetpokemon.nl/bewaren/displaykoffer-slabs): losse cases, slabdozen, koffers en displaykoffers voor PSA-slabs vergeleken.
 - [PSA Frankfurt](https://startmetpokemon.nl/grading/psa-europe-frankfurt): zelf inzenden bij PSA Europe vanuit Nederland, stap voor stap.
 - [PSA vs CGC vs Beckett](https://startmetpokemon.nl/grading/psa-vs-cgc-vs-bgs): welke grader je kiest.
 - [Is graden de moeite waard](https://startmetpokemon.nl/grading/is-graden-de-moeite-waard): rekenvoorbeeld en beslisboom.
