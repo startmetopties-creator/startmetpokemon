@@ -67,20 +67,12 @@
     });
   }
 
-  // Black Friday + Cyber Week 2026 (t/m 6 dec 23:59): bf.js in plaats van de gewone pop-up. Daarna vanzelf terug.
+  // MintArca-pop-up. Voor een tijdelijke actie: assets/bf.js en assets/kerst.js zijn de sjablonen (zie STATUS/LOGBOEK 2026).
   function loadPromo() {
-    var bf = Date.now() < Date.parse('2026-12-06T23:59:59+01:00');
     var s = document.createElement('script');
-    s.src = bf ? '/assets/bf.js?v=20261202ship' : '/assets/promo.js?v=20261219soort';
+    s.src = '/assets/promo.js?v=20261226guard';
     s.defer = true;
     document.body.appendChild(s);
-    // Kerststrook The Arca t/m ma 21 dec 2026 23:59, daarna vanzelf weg.
-    if (Date.now() < Date.parse('2026-12-21T23:59:59+01:00')) {
-      var k = document.createElement('script');
-      k.src = '/assets/kerst.js?v=20261219';
-      k.defer = true;
-      document.body.appendChild(k);
-    }
   }
 
   // Klikmeting richting MintArca: per pagina en per plek (blok, popup, tekstlink).

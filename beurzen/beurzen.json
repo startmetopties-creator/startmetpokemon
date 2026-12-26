@@ -11,7 +11,7 @@
     "gecontroleerd": "Datum waarop jij deze regel voor het laatst hebt nagelopen. Staat zichtbaar op de kaart, dat is precies wat de concurrentie niet doet.",
     "land": "Alleen invullen voor een beurs buiten Nederland, als landcode (BE). Provincie wordt dan 'Belgie' voor het filter."
   },
-  "laatst_bijgewerkt": "2026-12-19",
+  "laatst_bijgewerkt": "2026-12-26",
   "vindplaatsen": [
     {
       "naam": "Collectors Garden",
@@ -1115,6 +1115,14 @@
       "datums": [
         {
           "start": "2026-11-29"
+        },
+        {
+          "start": "2027-01-16",
+          "eind": "2027-01-17"
+        },
+        {
+          "start": "2027-03-13",
+          "eind": "2027-03-14"
         }
       ],
       "reeks": null,
@@ -1124,19 +1132,19 @@
         "early": "10:00"
       },
       "entree": {
-        "normaal": "5,00",
-        "early": "10,00",
-        "kind": "kinderen 6 tot en met 11 jaar 2,50 euro, tot en met 5 jaar gratis, middagticket vanaf 13:00 uur 3,50 euro, gezinsticket 10 euro"
+        "normaal": "4,00",
+        "early": "7,00",
+        "kind": "kinderen 6 tot en met 11 jaar 2 euro, tot en met 5 jaar gratis, middagticket vanaf 13:00 uur 3 euro, gezinsticket 7 euro"
       },
-      "standhouders": "10 tot 15 standhouders",
+      "standhouders": null,
       "graded": null,
       "tickets": "https://vaultoys.nl/products/tickets-pokemon-beurs-zoeterwoude",
       "site": "https://vaultoys.nl/",
       "bron": "https://vaultoys.nl/products/tickets-pokemon-beurs-zoeterwoude",
-      "gecontroleerd": "2026-11-16",
+      "gecontroleerd": "2026-12-26",
       "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "Kleine Pokemon-beurs van Con-NXT en ST Cards in Ons Huis, Zoeterwoude, met 10 tot 15 standhouders en ruiltafels. Early access vanaf 10:00 uur."
+      "omschrijving": "Pokemon-beurs van Con-NXT en ST Cards in Ons Huis, Zoeterwoude, in januari voor het eerst twee dagen, met elke dag andere standhouders en ruiltafels."
     },
     {
       "id": "happy-collecting-heerhugowaard",
@@ -1298,7 +1306,7 @@
     {
       "id": "veluwe-tcg-expo-hierden",
       "naam": "VeluweTCGexpo",
-      "organisator": null,
+      "organisator": "Veluwe TCG Expo",
       "plaats": "Hierden",
       "provincie": "Gelderland",
       "locatie": "Sportcomplex Rumels",
@@ -1321,11 +1329,11 @@
       },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/veluwetcgexpo-hierden-9-januari-2027",
-      "gecontroleerd": "2026-10-30",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.veluwe-tcg-expo.nl/",
+      "site": "https://www.veluwe-tcg-expo.nl/",
+      "bron": "https://www.veluwe-tcg-expo.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
       "omschrijving": "TCG-beurs in Sportcomplex Rumels, Hierden."
     },
@@ -2308,11 +2316,11 @@
     {
       "id": "card-universe-leiderdorp",
       "naam": "Card Universe Leiderdorp",
-      "organisator": null,
+      "organisator": "Card Universe",
       "plaats": "Leiderdorp",
       "provincie": "Zuid-Holland",
       "locatie": "Sporthal sportfondsen De Bloemerd",
-      "adres": null,
+      "adres": "Bloemerd 1A, 2353 BZ Leiderdorp",
       "datums": [
         {
           "start": "2027-01-03"
@@ -2321,24 +2329,28 @@
       "reeks": null,
       "tijden": {
         "open": "10:00",
-        "sluit": null,
+        "sluit": "16:00",
         "early": null
       },
-      "entree": null,
+      "entree": {
+        "normaal": "9,00",
+        "early": null,
+        "kind": "kinderen onder 10 jaar gratis, middagticket vanaf 13:30 uur 5 euro (prijzen online, inclusief servicekosten)"
+      },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
+      "tickets": "https://weeztix.shop/zrf54rek",
       "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/tcg-beurs-leiderdorp-pokemon-dragonball-one-piece-more-3-januari-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "bron": "https://weeztix.shop/zrf54rek",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
       "omschrijving": "TCG-beurs in Sporthal sportfondsen De Bloemerd, Leiderdorp."
     },
     {
       "id": "poke-papa-s-tcg-events-uitgeest",
       "naam": "Poké Papa's TCG Events",
-      "organisator": null,
+      "organisator": "Poké Papa's TCG Events",
       "plaats": "Uitgeest",
       "provincie": "Noord-Holland",
       "locatie": "Sporthal de Zien",
@@ -2349,22 +2361,28 @@
         },
         {
           "start": "2027-03-28"
+        },
+        {
+          "start": "2027-06-06"
+        },
+        {
+          "start": "2027-11-28"
         }
       ],
-      "reeks": null,
+      "reeks": "vier edities in 2027",
       "tijden": {
         "open": "11:00",
-        "sluit": null,
+        "sluit": "16:00",
         "early": "10:00"
       },
       "entree": null,
       "standhouders": null,
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/poke-papas-tcg-events-uitgeest-3-januari-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.pokepapa-tcg.com/",
+      "site": "https://www.pokepapa-tcg.com/",
+      "bron": "https://www.pokepapa-tcg.com/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
       "omschrijving": "TCG-beurs in Sporthal de Zien, Uitgeest."
     },
@@ -2744,12 +2762,12 @@
     },
     {
       "id": "con-nxt-roelofarendsveen-2027",
-      "naam": "Con-NXT Roelofarendsveen",
+      "naam": "Con-NXT Funko Pop! beurs Roelofarendsveen",
       "organisator": "Con-NXT",
       "plaats": "Roelofarendsveen",
       "provincie": "Zuid-Holland",
-      "locatie": null,
-      "adres": null,
+      "locatie": "Hal60",
+      "adres": "Pasteurweg 60, 2371 DW Roelofarendsveen",
       "datums": [
         {
           "start": "2027-02-20",
@@ -2766,12 +2784,12 @@
       "standhouders": null,
       "graded": null,
       "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/con-nxt-roelofarendsveen-20-februari-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "site": "https://vaultoys.nl/",
+      "bron": "https://vaultoys.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Roelofarendsveen."
+      "omschrijving": "Speciale editie van Con-NXT in Hal60 rond Funko Pop! en figures. Kom je vooral voor Pokemon-kaarten, kies dan een van de gewone edities."
     },
     {
       "id": "europe-collectors-festival-breda",
@@ -2989,11 +3007,11 @@
     {
       "id": "veluwe-tcg-expo-2-barneveld",
       "naam": "Veluwe TCG expo #2",
-      "organisator": null,
+      "organisator": "Veluwe TCG Expo",
       "plaats": "Barneveld",
       "provincie": "Gelderland",
       "locatie": "De Veluwehal Barneveld",
-      "adres": null,
+      "adres": "Nieuwe Markt 6, 3771 CB Barneveld",
       "datums": [
         {
           "start": "2027-03-27"
@@ -3001,18 +3019,18 @@
       ],
       "reeks": null,
       "tijden": {
-        "open": "10:00",
-        "sluit": null,
+        "open": "11:00",
+        "sluit": "16:00",
         "early": null
       },
       "entree": null,
-      "standhouders": null,
+      "standhouders": "200+ stands",
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/veluwe-tcg-expo-barneveld-27-maart-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.veluwe-tcg-expo.nl/",
+      "site": "https://www.veluwe-tcg-expo.nl/",
+      "bron": "https://www.veluwe-tcg-expo.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
       "omschrijving": "TCG-beurs in De Veluwehal Barneveld, Barneveld."
     },
@@ -3385,30 +3403,30 @@
     {
       "id": "veluwe-tcg-expo-3-harderwijk",
       "naam": "Veluwe TCG expo #3",
-      "organisator": null,
+      "organisator": "Veluwe TCG Expo",
       "plaats": "Harderwijk",
       "provincie": "Gelderland",
       "locatie": "Sportcomplex de Sypel",
-      "adres": null,
+      "adres": "Parkweg 4, 3842 AD Harderwijk",
       "datums": [
         {
-          "start": "2027-06-06"
+          "start": "2027-06-13"
         }
       ],
       "reeks": null,
       "tijden": {
-        "open": "10:00",
-        "sluit": null,
+        "open": "11:00",
+        "sluit": "16:00",
         "early": null
       },
       "entree": null,
-      "standhouders": null,
+      "standhouders": "160+ stands",
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/veluwe-tcg-expo-6-juni-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.veluwe-tcg-expo.nl/",
+      "site": "https://www.veluwe-tcg-expo.nl/",
+      "bron": "https://www.veluwe-tcg-expo.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
       "omschrijving": "TCG-beurs in Sportcomplex de Sypel, Harderwijk."
     },
@@ -3708,6 +3726,114 @@
       "status": "onder voorbehoud",
       "uitgelicht": false,
       "omschrijving": "TCG-dag van Con-Con binnen Winter Wonderland in Rotterdam Ahoy, met Pokémon, One Piece en Lorcana. Eén ticket geeft toegang tot de TCG Dag en de rest van Winter Wonderland."
+    },
+    {
+      "id": "con-nxt-beinsdorp",
+      "naam": "Con-NXT Mini-Con Beinsdorp",
+      "organisator": "Con-NXT",
+      "plaats": "Beinsdorp",
+      "provincie": "Noord-Holland",
+      "locatie": "Dorpshuis het Eiland",
+      "adres": null,
+      "datums": [
+        {
+          "start": "2026-12-28"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": "15:00",
+        "early": null
+      },
+      "entree": {
+        "normaal": "2,00",
+        "early": null,
+        "kind": "gezinsticket 5 euro"
+      },
+      "standhouders": null,
+      "graded": null,
+      "tickets": "https://vaultoys.nl/products/pokemon-beurs-beinsdorp-december-2026",
+      "site": "https://vaultoys.nl/",
+      "bron": "https://vaultoys.nl/products/pokemon-beurs-beinsdorp-december-2026",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Kleine Pokemon-beurs van Con-NXT op maandag in de kerstvakantie, met TCG, collectibles en fan art."
+    },
+    {
+      "id": "con-nxt-nootdorp",
+      "naam": "Con-NXT Nootdorp",
+      "organisator": "Con-NXT",
+      "plaats": "Nootdorp",
+      "provincie": "Zuid-Holland",
+      "locatie": "Zalencentrum Nove",
+      "adres": "Dorpsstraat 13, 2631 CR Nootdorp",
+      "datums": [
+        {
+          "start": "2027-01-09"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:30",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": "4,00",
+        "early": "7,00",
+        "kind": "kinderen 6 tot en met 11 jaar 2 euro, middagticket vanaf 13:00 uur 2,50 euro, gezinsticket 8 euro"
+      },
+      "standhouders": null,
+      "graded": null,
+      "tickets": "https://vaultoys.nl/products/con-nxt-nootdorp-9-10-januari",
+      "site": "https://vaultoys.nl/",
+      "bron": "https://vaultoys.nl/products/con-nxt-nootdorp-9-10-januari",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Eerste beurs van Con-NXT in Nootdorp, met Pokemon-kaarten, andere TCG en collectibles."
+    },
+    {
+      "id": "con-nxt-rijnsburg",
+      "naam": "Con-NXT Rijnsburg",
+      "organisator": "Con-NXT",
+      "plaats": "Rijnsburg",
+      "provincie": "Zuid-Holland",
+      "locatie": "De Voorhof",
+      "adres": "Vliet Noordzijde 36, 2231 GN Rijnsburg",
+      "datums": [
+        {
+          "start": "2027-02-20"
+        },
+        {
+          "start": "2027-03-20"
+        },
+        {
+          "start": "2027-04-24"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:30",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": "4,00",
+        "early": "7,00",
+        "kind": "kinderen 6 tot en met 11 jaar 2 euro, middagticket vanaf 13:00 uur 3 euro, gezinsticket vanaf 12:00 uur 7 euro"
+      },
+      "standhouders": null,
+      "graded": null,
+      "tickets": "https://vaultoys.nl/products/pokemon-beurs-rijnsburg-leiden-ticket",
+      "site": "https://vaultoys.nl/",
+      "bron": "https://vaultoys.nl/products/pokemon-beurs-rijnsburg-leiden-ticket",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Pokemon-beurs van Con-NXT en ST Cards in De Voorhof, Rijnsburg, vlak bij Leiden."
     }
   ]
 }

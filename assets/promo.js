@@ -7,6 +7,7 @@
  *   grading = /grading/* en module 2: lezers die (bijna) slabs hebben -> Guard eerst
  *   sets    = /sets/*, release-kalender, setlijsten: net geopend -> "Goede kaart getrokken?" -> Arca, alt naar de gids
  *   arca    = de rest (ook bewaren, home): The Arca zoals sinds 15 dec
+ * Sinds 26 dec 2026: Guard voorop op alle pagina's, zie ARCA_VOOROP.
  */
 (function () {
   var KEY = 'smp_promo_arca_until'; // nieuwe sleutel: wie de Guard-pop-up wegklikte, ziet de Arca een keer
@@ -22,8 +23,8 @@
     arca: {
       img: '/assets/arca-popup.webp', imgAlt: 'The Arca: displaykoffer met drie PSA-slabs achter het venster', nieuw: true,
       h: 'The Arca: je slabs in het zicht, veilig achter slot', hMob: 'Nieuw: The Arca',
-      t: 'Aluminium displaykoffer voor PSA-slabs. Je beste slabs achter het venster, de rest veilig in schuim eronder.', tMob: 'Displaykoffer voor PSA-slabs, vanaf &euro;55.',
-      li: ['2, 3 of 4 slabs in het venster, 24 tot 48 in schuim', 'Afsluitbaar met een TSA-cijferslot', 'Arca 2 &euro;55, Arca 3 &euro;75, Arca 4 &euro;95', 'Gratis verzending in Nederland'],
+      t: 'Aluminium displaykoffer voor PSA-slabs. Je beste slabs achter het venster, de rest veilig in schuim eronder.', tMob: 'Displaykoffer voor PSA-slabs, vanaf &euro;59.',
+      li: ['2, 3 of 4 slabs in het venster, 24 tot 48 in schuim', 'Afsluitbaar met een TSA-cijferslot', 'Arca 2 &euro;59, Arca 3 &euro;79, Arca 4 &euro;99', 'Gratis verzending in Nederland vanaf &euro;85'],
       btn: 'Bekijk The Arca', url: ARCA + '&utm_content=popup-arca',
       alt: 'Alleen een hoes per slab? Guard vanaf &euro;7,95', altUrl: GUARD + '&utm_content=popup-guard'
     },
@@ -33,17 +34,35 @@
       t: 'Het plastic van een slab krast sneller dan je denkt. De Guard vangt stoten op als slabs tegen elkaar schuiven.', tMob: 'De Guard houdt je slabs krasvrij. Vanaf &euro;5,50.',
       li: ['Flexibele TPU-hoes voor PSA-slabs', 'Open voorkant, label en kaart blijven zichtbaar', '1 voor &euro;7,95, 5 voor &euro;29,95, 10 voor &euro;55', 'Gratis verzending in Nederland vanaf &euro;25'],
       btn: 'Bekijk de Guard', url: GUARD + '&utm_content=popup-grading-guard',
-      alt: 'Meer slabs? Bekijk The Arca, displaykoffer vanaf &euro;55', altUrl: ARCA + '&utm_content=popup-grading-arca'
+      alt: 'Meer slabs? Bekijk The Arca, displaykoffer vanaf &euro;59', altUrl: ARCA + '&utm_content=popup-grading-arca'
     },
     sets: {
       img: '/assets/arca-popup.webp', imgAlt: 'The Arca: displaykoffer met drie PSA-slabs achter het venster',
       h: 'Goede kaart getrokken? Geef hem een plek', hMob: 'Goede kaart getrokken?',
-      t: 'Laat hem graden en zet de slab achter glas. The Arca is onze displaykoffer voor PSA-slabs, met plek voor de rest eronder.', tMob: 'Geef je slab een plek in The Arca, vanaf &euro;55.',
-      li: ['2, 3 of 4 slabs in het venster, 24 tot 48 in schuim', 'Afsluitbaar met een TSA-cijferslot', 'Arca 2 &euro;55, Arca 3 &euro;75, Arca 4 &euro;95'],
+      t: 'Laat hem graden en zet de slab achter glas. The Arca is onze displaykoffer voor PSA-slabs, met plek voor de rest eronder.', tMob: 'Geef je slab een plek in The Arca, vanaf &euro;59.',
+      li: ['2, 3 of 4 slabs in het venster, 24 tot 48 in schuim', 'Afsluitbaar met een TSA-cijferslot', 'Arca 2 &euro;59, Arca 3 &euro;79, Arca 4 &euro;99'],
       btn: 'Bekijk The Arca', url: ARCA + '&utm_content=popup-sets-arca',
       alt: 'Eerst graden? Zo pak je een goede trek aan', altUrl: '/grading/goede-kaart-getrokken', intern: true
     }
-  }[SOORT];
+  };
+  /* Sinds 26 dec 2026 staat de Guard overal voorop: van The Arca zijn er nog maar een paar, nieuwe voorraad
+   * komt rond april 2027. Dan ARCA_VOOROP op true zetten (en de cacheversie in nav.js ophogen). */
+  var ARCA_VOOROP = false;
+  if (!ARCA_VOOROP) {
+    V.sets = Object.assign({}, V.grading, {
+      h: 'Goede kaart getrokken en laten graden?', hMob: 'Kaart laten graden?',
+      t: 'Komt hij terug in een slab, houd die dan krasvrij. De Guard is onze hoes voor PSA-slabs en vangt stoten op.',
+      tMob: 'De Guard houdt je PSA-slab krasvrij. Vanaf &euro;5,50.',
+      url: GUARD + '&utm_content=popup-sets-guard',
+      alt: V.sets.alt, altUrl: V.sets.altUrl, intern: true
+    });
+    V.arca = Object.assign({}, V.grading, {
+      h: 'Heb je PSA-slabs? Houd ze krasvrij', hMob: 'Heb je PSA-slabs?',
+      url: GUARD + '&utm_content=popup-rest-guard',
+      altUrl: ARCA + '&utm_content=popup-rest-arca'
+    });
+  }
+  V = V[SOORT];
 
   function now() { return Date.now(); }
   function blocked() { try { return parseInt(localStorage.getItem(KEY) || '0', 10) > now(); } catch (e) { return false; } }
