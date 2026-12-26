@@ -67,6 +67,16 @@
       "naam": "Sea of Cards",
       "url": "https://seaofcards.nl/",
       "soort": "organisator"
+    },
+    {
+      "naam": "TCG Agenda",
+      "url": "https://tcgagenda.nl/agenda/",
+      "soort": "agenda"
+    },
+    {
+      "naam": "TCG Atlas",
+      "url": "https://tcgatlas.eu/beurzen/",
+      "soort": "agenda"
     }
   ],
   "beurzen": [
@@ -791,36 +801,45 @@
     {
       "id": "tcg-expo-lelystad",
       "naam": "TCG Expo Lelystad",
-      "organisator": null,
+      "organisator": "TCG Expo",
       "plaats": "Lelystad",
       "provincie": "Flevoland",
       "locatie": "Van der Valk Hotel Lelystad",
       "adres": "Larserplein 1, 8226 PB Lelystad",
       "datums": [
         {
-          "start": "2026-11-07"
+          "start": "2027-02-20",
+          "eind": "2027-02-21"
+        },
+        {
+          "start": "2027-04-17",
+          "eind": "2027-04-18"
+        },
+        {
+          "start": "2027-06-26",
+          "eind": "2027-06-27"
+        },
+        {
+          "start": "2027-09-25",
+          "eind": "2027-09-26"
         }
       ],
       "reeks": null,
       "tijden": {
-        "open": "17:00",
-        "sluit": "22:00",
+        "open": "11:00",
+        "sluit": "17:00",
         "early": null
       },
-      "entree": {
-        "normaal": null,
-        "early": null,
-        "kind": "vanaf 10,00 euro volgens de agenda van Pokeradar"
-      },
-      "standhouders": "ongeveer 60 tafels",
+      "entree": null,
+      "standhouders": "60 tafels",
       "graded": null,
       "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/tcg-expo-van-der-valk-lelystad-7-november-2026",
-      "gecontroleerd": "2026-10-30",
+      "site": "https://www.tcgexpo.nl/",
+      "bron": "https://www.pokeradar.nl/evenement/tcg-expo-lelystad-20-februari-2027",
+      "gecontroleerd": "2026-12-26",
       "status": "onder voorbehoud",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Van der Valk Hotel Lelystad, Lelystad. Volgens de agenda van Pokeradar staan er ongeveer 60 tafels. Een avondbeurs."
+      "omschrijving": "Tweedaagse TCG-beurs in Van der Valk Hotel Lelystad. Volgens de agenda van Pokeradar op zaterdag van 17:00 tot 22:00 uur en op zondag van 11:00 tot 17:00 uur."
     },
     {
       "id": "pococon-zwolle",
@@ -2290,7 +2309,7 @@
       "plaats": "Rotterdam",
       "provincie": "Zuid-Holland",
       "locatie": "Winkelcentrum Keizerswaard",
-      "adres": null,
+      "adres": "Keizerswaard 55, 3078 AL Rotterdam",
       "datums": [
         {
           "start": "2027-01-02"
@@ -2302,16 +2321,20 @@
         "sluit": "16:00",
         "early": null
       },
-      "entree": null,
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "gratis"
+      },
       "standhouders": "125+ stands",
       "graded": null,
       "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/tcg-united-rotterdam-2-januari-2027",
-      "gecontroleerd": "2026-12-19",
-      "status": "onder voorbehoud",
+      "site": "https://www.keizerswaard.nl/",
+      "bron": "https://www.keizerswaard.nl/nwb/-",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "Tweede editie van TCG UNITED, in Winkelcentrum Keizerswaard in Rotterdam-Zuid. Volgens de agenda van Pokeradar meer dan 125 stands en gratis toegang."
+      "omschrijving": "Gratis Pokemon-beurs in Winkelcentrum Keizerswaard in Rotterdam-Zuid, de tweede editie van TCG UNITED. Datum en tijden staan op de site van het winkelcentrum."
     },
     {
       "id": "card-universe-leiderdorp",
@@ -2639,32 +2662,41 @@
     {
       "id": "cardmaniacs-nijmegen",
       "naam": "CardManiacs Nijmegen",
-      "organisator": null,
+      "organisator": "CardManiacs",
       "plaats": "Nijmegen",
       "provincie": "Gelderland",
-      "locatie": null,
-      "adres": null,
+      "locatie": "De Vasim",
+      "adres": "Winselingseweg 41, 6541 AV Nijmegen",
       "datums": [
         {
-          "start": "2027-01-31"
+          "start": "2027-01-30",
+          "eind": "2027-01-31"
+        },
+        {
+          "start": "2027-08-14",
+          "eind": "2027-08-15"
         }
       ],
       "reeks": null,
       "tijden": {
         "open": "11:00",
-        "sluit": null,
+        "sluit": "17:00",
         "early": "10:00"
       },
-      "entree": null,
-      "standhouders": null,
+      "entree": {
+        "normaal": "9,50",
+        "early": "14,50",
+        "kind": "kinderen onder 8 jaar gratis, middagticket vanaf 14:00 uur 5,50 euro, weekendticket 17,95 euro"
+      },
+      "standhouders": "ongeveer 218 tafels",
       "graded": null,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/cardmaniacs-nijmegen-31-januari-2027",
-      "gecontroleerd": "2026-11-13",
-      "status": "onder voorbehoud",
+      "tickets": "https://cardmaniacs.nl/#tickets",
+      "site": "https://cardmaniacs.nl/",
+      "bron": "https://cardmaniacs.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "TCG-beurs in Nijmegen."
+      "omschrijving": "Tweedaagse beurs voor TCG en sportkaarten in De Vasim in Nijmegen."
     },
     {
       "id": "card-universe-franeker",
@@ -3665,7 +3697,7 @@
     {
       "id": "tcg-expo-noordwijk",
       "naam": "TCG Expo",
-      "organisator": null,
+      "organisator": "TCG Expo",
       "plaats": "Noordwijk",
       "provincie": "Zuid-Holland",
       "locatie": "Van der Valk Palace Hotel Noordwijk",
@@ -3689,13 +3721,13 @@
       },
       "standhouders": "24 standhouders",
       "graded": true,
-      "tickets": null,
-      "site": null,
-      "bron": "https://www.pokeradar.nl/evenement/tcg-expo-noordwijk-16-januari-2027",
-      "gecontroleerd": "2026-12-14",
-      "status": "onder voorbehoud",
+      "tickets": "https://www.tcgexpo.nl/tickets",
+      "site": "https://www.tcgexpo.nl/",
+      "bron": "https://www.tcgexpo.nl/tickets",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
       "uitgelicht": false,
-      "omschrijving": "Tweedaagse TCG-beurs in het Van der Valk Palace Hotel in Noordwijk, met een ruilzone en een inleverpunt voor PSA, Beckett en CGC. Volgens de agenda van Pokeradar op zaterdag van 17:00 tot 22:00 uur en op zondag van 11:00 tot 17:00 uur."
+      "omschrijving": "Tweedaagse TCG-beurs in het Van der Valk Palace Hotel in Noordwijk, met een ruilzone en een inleverpunt voor PSA, Beckett en CGC. Zaterdag van 17:00 tot 22:00 uur, zondag van 11:00 tot 17:00 uur."
     },
     {
       "id": "winter-wonderland-tcg-dag-rotterdam",
@@ -3716,16 +3748,20 @@
         "sluit": "23:00",
         "early": null
       },
-      "entree": null,
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "ticket voor Winter Wonderland nodig, vanaf 12,50 euro"
+      },
       "standhouders": null,
       "graded": null,
-      "tickets": null,
+      "tickets": "https://www.ahoy.nl/en/events/festival/winter-wonderland-rotterdam",
       "site": null,
       "bron": "https://www.pokeradar.nl/evenement/winter-wonderland-tcg-dag-rotterdam-28-december-2026",
-      "gecontroleerd": "2026-12-19",
+      "gecontroleerd": "2026-12-26",
       "status": "onder voorbehoud",
       "uitgelicht": false,
-      "omschrijving": "TCG-dag van Con-Con binnen Winter Wonderland in Rotterdam Ahoy, met Pokémon, One Piece en Lorcana. Eén ticket geeft toegang tot de TCG Dag en de rest van Winter Wonderland."
+      "omschrijving": "TCG-dag van Con-Con binnen Winter Wonderland in Rotterdam Ahoy, met Pokémon, One Piece en Lorcana. Eén ticket geeft toegang tot de TCG Dag en de rest van Winter Wonderland. De TCG Dag staat niet op de praktische pagina van Winter Wonderland zelf, dus check het programma voordat je een ticket koopt."
     },
     {
       "id": "con-nxt-beinsdorp",
@@ -3834,6 +3870,238 @@
       "status": "bevestigd",
       "uitgelicht": false,
       "omschrijving": "Pokemon-beurs van Con-NXT en ST Cards in De Voorhof, Rijnsburg, vlak bij Leiden."
+    },
+    {
+      "id": "michis-cardshow-naaldwijk",
+      "naam": "Michi's Cardshow",
+      "organisator": "Michi's Cardshow",
+      "plaats": "Naaldwijk",
+      "provincie": "Zuid-Holland",
+      "locatie": "Winkelcentrum De Tuinen",
+      "adres": null,
+      "datums": [
+        {
+          "start": "2027-02-20"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:00",
+        "sluit": "16:30",
+        "early": null
+      },
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "gratis, volgens de agenda van Pokeradar"
+      },
+      "standhouders": "150 tafels",
+      "graded": null,
+      "tickets": null,
+      "site": "https://michiscardshow.nl/",
+      "bron": "https://www.pokeradar.nl/evenement/michis-cardshow-naaldwijk-20-februari-2027",
+      "gecontroleerd": "2026-12-26",
+      "status": "onder voorbehoud",
+      "uitgelicht": false,
+      "omschrijving": "Tweede editie van deze gratis beurs in winkelcentrum De Tuinen, met Pokemon, One Piece, Lorcana en voetbalkaarten. Voor kinderen is er een workshop en schminken."
+    },
+    {
+      "id": "collectors-plaza-assen",
+      "naam": "Collectors Plaza",
+      "organisator": "Collectors Plaza",
+      "plaats": "Assen",
+      "provincie": "Drenthe",
+      "locatie": "Van der Valk Hotel Assen",
+      "adres": "Balkenweg 1, 9405 CC Assen",
+      "datums": [
+        {
+          "start": "2027-02-20",
+          "eind": "2027-02-21"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": "7,50",
+        "early": "10,00",
+        "kind": "kinderen tot en met 6 jaar gratis, middagticket vanaf 13:00 uur 4 euro"
+      },
+      "standhouders": null,
+      "graded": null,
+      "tickets": "https://shop.weeztix.com/258b0467-f811-48b8-8fc5-36106d0efde4",
+      "site": "https://collectorsplaza.nl/",
+      "bron": "https://collectorsplaza.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Eerste editie van deze tweedaagse beurs aan het begin van de voorjaarsvakantie. Een ticket geldt voor een dag."
+    },
+    {
+      "id": "master-pullz-heerenveen-xxl",
+      "naam": "Master Pullz Heerenveen XXL",
+      "organisator": "Master Pullz",
+      "plaats": "Heerenveen",
+      "provincie": "Friesland",
+      "locatie": "Sportstad Heerenveen",
+      "adres": "Abe Lenstra Boulevard 23-Q, 8448 JA Heerenveen",
+      "datums": [
+        {
+          "start": "2027-02-21"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "kinderen tot en met 4 jaar gratis"
+      },
+      "standhouders": "300 tafels",
+      "graded": null,
+      "tickets": "https://shop.weeztix.com/7f148623-c6c3-4242-a11a-6f6fb87255a0",
+      "site": "https://masterpullz.com/",
+      "bron": "https://masterpullz.com/beurs/heerenveen-xxl",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Grote editie van Master Pullz in Sportstad Heerenveen. VIP vanaf 10:00, regulier vanaf 11:00."
+    },
+    {
+      "id": "master-pullz-zwolle",
+      "naam": "Master Pullz Zwolle",
+      "organisator": "Master Pullz",
+      "plaats": "Zwolle",
+      "provincie": "Overijssel",
+      "locatie": "Landstede Hal ZBC",
+      "adres": "Ossenkamp 5, 8024 AG Zwolle",
+      "datums": [
+        {
+          "start": "2027-02-28"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": "16:00",
+        "early": "10:00"
+      },
+      "entree": {
+        "normaal": null,
+        "early": null,
+        "kind": "kinderen tot en met 4 jaar gratis"
+      },
+      "standhouders": "170 tafels",
+      "graded": null,
+      "tickets": "https://shop.weeztix.com/2f685925-b3e8-4a38-a93b-584a18518916/tickets",
+      "site": "https://masterpullz.com/",
+      "bron": "https://masterpullz.com/beurs/zwolle-2",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Master Pullz in de Landstede-hal in Zwolle. VIP vanaf 10:00, regulier vanaf 11:00. Let op: sommige agenda's noemen 21 februari, volgens de organisator is het 28 februari."
+    },
+    {
+      "id": "pocketflex-veenendaal",
+      "naam": "Pocketflex Veenendaal",
+      "organisator": "Pocketflex",
+      "plaats": "Veenendaal",
+      "provincie": "Utrecht",
+      "locatie": "Sporthal West",
+      "adres": "Veenslag 72, 3905 SL Veenendaal",
+      "datums": [
+        {
+          "start": "2027-02-28"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": "16:30",
+        "early": null
+      },
+      "entree": null,
+      "standhouders": "ongeveer 110 tafels",
+      "graded": null,
+      "tickets": "https://pocketflex.nl/#tickets",
+      "site": "https://pocketflex.nl/",
+      "bron": "https://pocketflex.nl/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "TCG-beurs van Pocketflex in Sporthal West. Gratis parkeren bij de sporthal."
+    },
+    {
+      "id": "collectable-world-events-gorinchem",
+      "naam": "Collectable World Events Gorinchem",
+      "organisator": "Collectable World Events",
+      "plaats": "Gorinchem",
+      "provincie": "Zuid-Holland",
+      "locatie": "Evenementenhal Gorinchem",
+      "adres": "Franklinweg 2, 4207 HZ Gorinchem",
+      "datums": [
+        {
+          "start": "2027-02-27",
+          "eind": "2027-02-28"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "10:00",
+        "sluit": "17:00",
+        "early": null
+      },
+      "entree": {
+        "normaal": "11,99",
+        "early": null,
+        "kind": "kinderen tot en met 8 jaar gratis zolang de voorraad strekt (wel een ticket nodig), cosplayticket 8,99 euro"
+      },
+      "standhouders": null,
+      "graded": null,
+      "tickets": "https://collectableworldevents.nl/en/tickets/",
+      "site": "https://collectableworldevents.nl/",
+      "bron": "https://collectableworldevents.nl/en/",
+      "gecontroleerd": "2026-12-26",
+      "status": "bevestigd",
+      "uitgelicht": false,
+      "omschrijving": "Grote tweedaagse beurs met Pokemon, One Piece en Yu-Gi-Oh, cosplay en een gamehoek."
+    },
+    {
+      "id": "tcg-beurs-zachte-g-veldhoven",
+      "naam": "TCG Beurs met een zachte G",
+      "organisator": null,
+      "plaats": "Veldhoven",
+      "provincie": "Noord-Brabant",
+      "locatie": "Tuincentrum Coppelmans",
+      "adres": null,
+      "datums": [
+        {
+          "start": "2027-02-28"
+        }
+      ],
+      "reeks": null,
+      "tijden": {
+        "open": "11:00",
+        "sluit": null,
+        "early": null
+      },
+      "entree": null,
+      "standhouders": null,
+      "graded": null,
+      "tickets": null,
+      "site": null,
+      "bron": "https://www.pokeradar.nl/evenement",
+      "gecontroleerd": "2026-12-26",
+      "status": "onder voorbehoud",
+      "uitgelicht": false,
+      "omschrijving": "TCG-beurs in Tuincentrum Coppelmans in Veldhoven."
     }
   ]
 }
