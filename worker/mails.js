@@ -1,10 +1,11 @@
 // Welkomstmails. Overgenomen uit de MailerLite-automation "Welkom per bron".
 // {{AFMELDEN}} wordt per ontvanger vervangen door een persoonlijke afmeldlink.
 
-// Zelfde routering als in MailerLite: eerste match wint.
+// Eerste match wint. 'grading' is toegevoegd op 28 dec 2026 (kreeg eerst plan30).
 export function kiesVariant(bron) {
   const b = String(bron || '').toLowerCase();
   if (b.includes('setlijst')) return 'afvinklijst';
+  if (b.includes('checklist-grading')) return 'grading';
   if (b.includes('beurzen')) return 'beurzen';
   if (['/sets/', 'release-kalender', 'cadeau', 'adventskalender'].some((s) => b.includes(s))) return 'releases';
   return 'plan30';
@@ -48,6 +49,10 @@ const A = 'style="color:#8a5a00;"';
 const KNOP = 'style="display:inline-block;background:#1f1f1f;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:6px;font-size:15px;"';
 const P = 'style="margin:0 0 16px;"';
 const H2 = 'style="margin:26px 0 8px;font-family:Georgia,serif;font-size:20px;font-weight:normal;"';
+const VRAAG = 'style="margin:26px 0;padding:18px 0 0;border-top:1px solid #e6e1d7;"';
+
+// Links naar MintArca. Meten in Shopify: utm_campaign=welkom, utm_content=de mail.
+const guard = (mail) => `https://mintarca.com/nl/products/guard?utm_source=startmetpokemon&amp;utm_medium=welkomstmail&amp;utm_campaign=welkom&amp;utm_content=${mail}`;
 
 function licht({ titel, preheader, eyebrow, inhoud }) {
   return `<!doctype html>
@@ -93,6 +98,31 @@ const MAILS = {
 <h2 ${H2}>Wat er nog meer aankomt</h2>
 <p ${P}>In de <a href="https://startmetpokemon.nl/kopen/release-kalender" ${A}>release-kalender</a> staat welke set als volgende uitkomt, met een agenda-knop per set. En wil je liever in het echt kopen en ruilen, dan vind je in de <a href="https://startmetpokemon.nl/beurzen/" ${A}>beursagenda</a> de beurzen bij jou in de buurt.</p>
 <p ${P}>Lijst niet goed gegaan, of zoek je een lijst van een andere set? Antwoord gewoon op deze mail.</p>
+<p ${VRAAG}><strong>Heb je al gegradeerde kaarten?</strong> Laat het ons weten, dan denken we mee over hoe je ze het best bewaart. Met ons eigen merk MintArca hebben we <a href="${guard('afvinklijst')}" ${A}>de Guard</a>, een beschermrand om je PSA-slab.</p>
+`,
+    }),
+  },
+
+  grading: {
+    subject: 'Je grading-checklist staat klaar',
+    html: licht({
+      titel: 'Je grading-checklist staat klaar',
+      preheader: 'De checklist als PDF, en drie fouten die het vaakst geld kosten.',
+      eyebrow: 'Grading',
+      inhoud: `<p ${P}>Hoi,</p>
+<p ${P}>Bedankt voor je aanmelding. Hier is de checklist om je kaart klaar te maken voor PSA. Print hem uit en vink hem af per zending.</p>
+<p style="margin:0 0 22px;"><a href="https://startmetpokemon.nl/downloads/Start-Met-Pokemon-grading-checklist.pdf" ${KNOP}>Download de checklist</a></p>
+<h2 ${H2}>Hier gaat het vaak mis</h2>
+<p ${P}><strong>Rekenen met een 10.</strong> Reken met een 9. Kan graden alleen uit als het een 10 wordt, dan is het een gok. In de <a href="https://startmetpokemon.nl/grading/grading-rekenhulp" ${A}>rekenhulp</a> zie je snel of het loont.</p>
+<p ${P}><strong>De kaart poetsen.</strong> Blaas alleen stof weg. Is een kaart schoongemaakt, dan betaal je PSA wel, maar krijg je geen cijfer.</p>
+<p ${P}><strong>Versturen in een toploader.</strong> Gebruik een penny sleeve en een semi-rigide houder. Uit een toploader moet de kaart gewrikt worden, en dat kan schade geven.</p>
+<p ${P}>Elke stap staat uitgelegd in <a href="https://startmetpokemon.nl/grading/kaart-klaarmaken-voor-grading" ${A}>je kaart klaarmaken voor grading</a>.</p>
+<h2 ${H2}>En als je slab terug is</h2>
+<p ${P}>Een slab beschermt je kaart, maar krast zelf ook. Daarom hebben we met ons eigen merk MintArca de Guard: een beschermrand die om je PSA-slab past. Je kiest uit elf kleuren, vanaf &euro;7,95.</p>
+<p style="margin:0 0 16px;"><a href="${guard('grading-foto')}"><img src="https://startmetpokemon.nl/assets/mail/guard-hand.jpg" width="544" alt="Drie PSA-slabs in een Guard, in verschillende kleuren" style="display:block;width:100%;max-width:544px;height:auto;border:0;border-radius:8px;"></a></p>
+<p style="margin:0 0 26px;"><a href="${guard('grading')}" ${KNOP}>Bekijk de Guard</a></p>
+<p ${P}><strong>Welke kaart wil je laten graden?</strong> Antwoord gewoon op deze mail als je twijfelt, dan denken we mee.</p>
+<p ${P}>Begin je net met verzamelen? Dan is ons <a href="https://startmetpokemon.nl/downloads/Start-Met-Pokemon-30-dagen-plan.pdf" ${A}>gratis 30-dagenplan</a> ook iets voor je.</p>
 `,
     }),
   },
@@ -114,6 +144,7 @@ const MAILS = {
 <p ${P}><strong>Neem contant geld mee.</strong> Niet elke standhouder heeft een pinautomaat, en contant onderhandelt makkelijker.</p>
 <p ${P}><strong>Kijk naar de conditie.</strong> Dat is het voordeel van een beurs: je hebt de kaart in handen. Let op de randen, de hoeken en de centrering voordat je betaalt. Wil je kaarten verkopen, lees dan eerst <a href="https://startmetpokemon.nl/waarde/pokemon-kaarten-verkopen" ${A}>Pokémon-kaarten verkopen</a>.</p>
 <p ${P}>Staat er een beurs niet in de agenda, of klopt er iets niet? Antwoord gewoon op deze mail.</p>
+<p ${VRAAG}><strong>Neem je slabs mee naar de beurs?</strong> Met ons eigen merk MintArca hebben we <a href="${guard('beurzen')}" ${A}>de Guard</a>, een beschermrand om je PSA-slab. Handig als je kaarten door veel handen gaan.</p>
 `,
     }),
   },
@@ -136,6 +167,7 @@ const MAILS = {
 <p ${P}>Twijfel je wat een normale prijs is? In de <a href="https://startmetpokemon.nl/kopen/adviesprijzen-msrp-gids" ${A}>gids over adviesprijzen</a> staat waar je op let, en in <a href="https://startmetpokemon.nl/kopen/waar-pokemon-kaarten-kopen" ${A}>waar je Pokémon-kaarten koopt</a> welke winkels en webshops er zijn.</p>
 <h2 ${H2}>Japans of Engels?</h2>
 <p ${P}>Japan brengt dezelfde kaarten meestal een paar maanden eerder uit. Wil je weten wat er in een Engelse set komt, dan geeft de Japanse versie vaak al een goed beeld. In de kalender zet je de Japanse datums erbij met de schakelaar boven de detailsectie.</p>
+<p ${VRAAG}><strong>Laat je je mooiste kaarten graden?</strong> Met ons eigen merk MintArca hebben we <a href="${guard('releases')}" ${A}>de Guard</a>, een beschermrand om je PSA-slab. Heb je een vraag over graden of bewaren? Antwoord gewoon op deze mail.</p>
 `,
     }),
   },
@@ -173,7 +205,8 @@ const MAILS = {
           </ol>
         </div>
         <p style="font-size:15px;line-height:1.65;margin:24px 0 0 0;color:#C5CCD8;"><strong style="color:#F1F5F9;">Wat je in de PDF vindt:</strong> een week-voor-week plan, de aankoop-checklist, een vergelijking van marktplaatsen die Nederlanders gebruiken, en de rode vlaggen die beginners het vaakst geld kosten.</p>
-        <p style="font-size:15px;line-height:1.65;margin:18px 0 0 0;color:#94A3B8;">Vanaf nu krijg je af en toe een marktupdate. Wat beweegt in sealed, grading en singles, en wat dat voor jouw portefeuille betekent. Uitschrijven kan altijd onderaan elke mail.</p>
+        <p style="font-size:15px;line-height:1.65;margin:18px 0 0 0;color:#94A3B8;">Vanaf nu krijg je af en toe een mail van ons. Uitschrijven kan altijd onderaan elke mail.</p>
+        <p style="font-size:15px;line-height:1.65;margin:24px 0 0 0;padding:20px 0 0 0;border-top:1px solid #1E293B;color:#C5CCD8;"><strong style="color:#F1F5F9;">Heb je al gegradeerde kaarten?</strong> Laat het ons weten, dan denken we mee over hoe je ze het best bewaart. Met ons eigen merk MintArca hebben we <a href="${guard('plan30')}" style="color:#FACC15;">de Guard</a>, een beschermrand om je PSA-slab.</p>
         <p style="font-size:15px;line-height:1.65;margin:28px 0 0 0;color:#F1F5F9;">Veel succes met stap 1.</p>
         <p style="font-family:'DM Serif Display',Georgia,serif;font-size:18px;line-height:1.4;margin:6px 0 0 0;color:#FACC15;">Start Met Pokémon</p>
         <hr style="border:none;border-top:1px solid #1E293B;margin:32px 0 16px 0;">

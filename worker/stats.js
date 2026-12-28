@@ -106,7 +106,7 @@ const LANDEN = { NL: 'Nederland', BE: 'België', DE: 'Duitsland', FR: 'Frankrijk
 function landNaam(c) {
   try { return (regioNamen && regioNamen.of(c)) || LANDEN[c] || c; } catch { return LANDEN[c] || c; }
 }
-const VARIANT = { plan30: '30-dagen plan', afvinklijst: 'Afvinklijst', beurzen: 'Beurzen', releases: 'Releases', mailerlite: 'Nog via MailerLite' };
+const VARIANT = { plan30: '30-dagen plan', grading: 'Grading-checklist', afvinklijst: 'Afvinklijst', beurzen: 'Beurzen', releases: 'Releases', mailerlite: 'Nog via MailerLite' };
 const BLOKNAMEN = {
   'aanmelden-boven': 'Blok bovenaan (compact)',
   community: 'Homepage-blok',
