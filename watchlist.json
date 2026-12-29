@@ -1,42 +1,42 @@
 {
-  "opmerking": "Maandelijks bijwerken tijdens de marktupdate-sessie. Prijzen alleen uit geverifieerde bron (prijzen van Mick, screenshot of live productpagina). 'verandering' is het verschil t.o.v. de vorige peiling als string (bijv. '+6%' of '-3%'), of null bij een eerste peiling. Peiling 30 november 2026: alle zeven prijzen aangeleverd door Mick op 30 november, verandering berekend t.o.v. de peiling van 31 oktober 2026. update_url wijst naar de marktupdate van november 2026.",
-  "peildatum": "30 november 2026",
-  "update_url": "/nieuws/marktupdate-november-2026",
+  "opmerking": "Maandelijks bijwerken bij de marktupdate. Sinds 29 december 2026 haalt Claude de prijzen zelf op: mediaan van de Cardmarket-dagprijzen over de laatste tien dagen, Moonbreon PSA 10 van PriceCharting (omgerekend). 'verandering' is tegenover dezelfde maat een maand eerder, niet tegenover de oude reeks t/m november 2026. Werkwijze: _werkdocumenten/watchlist/.",
+  "peildatum": "29 december 2026",
+  "update_url": "/nieuws/marktupdate-december-2026",
   "items": [
     {
       "naam": "Charizard EX 199",
-      "prijs": "€370",
-      "verandering": "-5%"
+      "prijs": "€315",
+      "verandering": "+10%"
     },
     {
       "naam": "Pikachu with Grey Felt Hat",
-      "prijs": "€600",
-      "verandering": "-3%"
+      "prijs": "€555",
+      "verandering": "+3%"
     },
     {
       "naam": "Lugia V (Silver Tempest)",
-      "prijs": "€420",
-      "verandering": "-5%"
+      "prijs": "€405",
+      "verandering": "+7%"
     },
     {
       "naam": "Moonbreon PSA 10",
-      "prijs": "€3.750",
-      "verandering": "-1%"
+      "prijs": "€3.120",
+      "verandering": "-2%"
     },
     {
       "naam": "151 ETB",
-      "prijs": "€480",
-      "verandering": "+9%"
+      "prijs": "€420",
+      "verandering": "+5%"
     },
     {
       "naam": "Prismatic Evolutions ETB",
-      "prijs": "€150",
-      "verandering": "+4%"
+      "prijs": "€145",
+      "verandering": "+5%"
     },
     {
       "naam": "Prismatic Evolutions Booster Bundle",
-      "prijs": "€85",
-      "verandering": "+9%"
+      "prijs": "€76",
+      "verandering": "+6%"
     }
   ]
 }
