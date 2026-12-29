@@ -6,7 +6,7 @@ Kaartnamen en setnamen gebruiken we in het Engels, zoals ze in Nederland verkoch
 
 ## Releases en sets
 
-- [Pokemon release-kalender](https://startmetpokemon.nl/kopen/release-kalender): alle nieuwe Engelstalige sets en producten van dit jaar met datums, plus de Japanse releases.
+- [Pokemon release-kalender](https://startmetpokemon.nl/kopen/release-kalender): alle nieuwe Engelstalige sets en producten van 2027 en 2026 met datums, plus de Japanse releases.
 - [Alle Pokémon-sets op volgorde](https://startmetpokemon.nl/sets/pokemon-sets-op-volgorde): moderne sets op releasedatum, per serie.
 - [Alle series op volgorde](https://startmetpokemon.nl/sets/pokemon-series-op-volgorde): de 15 series van Base (1999) tot Mega Evolution.
 - [Setgidsen](https://startmetpokemon.nl/sets/): per set de kaartlijst, chase cards en sealed producten.
