@@ -67,6 +67,7 @@ Kaartnamen en setnamen gebruiken we in het Engels, zoals ze in Nederland verkoch
 ## Marktupdates
 
 - [Nieuws en marktupdates](https://startmetpokemon.nl/nieuws/): elke maand de Nederlandse Pokémon-markt met geverifieerde prijzen.
+- [De Pokémon-markt in 2026](https://startmetpokemon.nl/nieuws/de-pokemon-markt-in-2026): jaaroverzicht met 30th Celebration, PSA, records en prijzen.
 
 ## Optional
 
